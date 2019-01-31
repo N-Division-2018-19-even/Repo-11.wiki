@@ -29,6 +29,12 @@ Affordable|  *  | 1 |  0  |  1  |
 User friendly| 0 |  *  |  0  | 0  |
 Safety |  1  |  1  |  *  | 2  |
 
+ Ranking of objectives is as follows ,
+1. Safety
+2. Affordable
+3. User friendly
+ 
+
 
 
 
