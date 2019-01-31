@@ -6,7 +6,7 @@
                 3.  Saiprasanna   
                 4.  Samarth Vernekar    
 3.Clients: Manikanta Poojar   
-4.Users:   What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
+4.Users: 
 
 | SL NO | QUESTIONS | ANSWERS | CATEGORY | 
 -|-|-|-|
