@@ -6,15 +6,16 @@
                 3.  Saiprasanna   
                 4.  Samarath Vernekar    
 3.Clients: Manikanta Sir   
-4.Users:  
+4.Users:   What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
 
 | SL NO | QUESTIONS | ANSWERS | CATEGORY | 
 -|-|-|-|
 |1.| What type of materials bot have to sort ? | The bot have to sort materials made from cardboard | objective |   
 |2.| Should the storage be automated ? | Yes. The storage should be automated | Objective |
-|3.| Is working of the machine is through power supply or by any other means ? | Working of machine is through power supply |
-|4.| What is the maximum cost of the machine ? | max cost of the machine is 4000 | Constraints |
-|5.| What is the dimension of the material ? | The dimension of the shape 5cm for sphere and 5cm for cuboid | Constraints |
-|6.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
-|7.| How much shapes ( circle or cuboid ) it has to store ? | It has to store 10 shapes ( sphere and cuboid ) | Constraints |
-|8.| How many shape it has to sort at a time ? | it has to store one shape at a time |
+|3.| What should be the source of power supply ? | The machine should work on both AC and DC power supply | Objective |
+|4.| What is the maximum cost of the machine ? | Maximum cost of the machine is 4000 | Constraints |
+|5.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
+|6.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1. sphere : radius 5cm 2. cuboid : side 5cm | Constraints |
+|7.| What should be the maximum storage of the storage container ? | It has to store 10 objects ( sphere and cuboid ) | Constraints |
+|8.| How many shape it has to sort at a time ? | it has to store one shape at a time | Function |
+|9.
