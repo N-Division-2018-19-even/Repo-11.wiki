@@ -43,7 +43,7 @@ Safety |  1  |  1  |  *  | 2  |
 
 ### Problem Definition Version 1.1 ### 
 
-" Design a interactive and automatic shape sorting machine which should be safe,affordable,efficient,and user-friendly".
+" In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process. Design a interactive and automatic shape sorting machine which should be safe,affordable,efficient,and user-friendly".
 
 ### List of Constraints : 
 
