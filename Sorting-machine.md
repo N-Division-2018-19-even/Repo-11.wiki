@@ -1,3 +1,4 @@
+#     Sorting equipment is used to separate dissimilar items into predetermined groupings as part of an automated process. There are many different types of sorting machines. Kick sorters move parts, items, or cartons from one side of conveyor to another. Paddle sorters and pop-up sorters also move items, but are bidirectional. Paddle sorters use a system of overhead paddles while pop-up sorters use powered rollers that are rise and fall between parallel belts. Cross belt sorters can handle a wide variety of products, regardless of size, weight and surface characteristics. When integrated with other equipment, cross belt sorters cancan also perform dispensing, identification, and labeling operations. Large, complex sorting equipment can also be incorporated into order fulfillment systems for items such as books, compact discs (CDs), and shrink-wrapped software. 
 # Gathering Pertinent Information
 ## 1.What kind of information source are to be searched?
 -To find what are similar type of machine which sort things or rather we can say materials ,the necessary source which we have to explor is by using means of Youtube to a;; the basic information we need to get about the existing machine.
@@ -11,3 +12,4 @@
 * https://www.diva-portal.org>sash>get
 * www.zapmeta.co.in/sorting+machines
 * www.anritsu.com
+* https://www.globalspec.com
