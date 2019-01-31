@@ -39,12 +39,32 @@ Safety |  1  |  1  |  *  | 2  |
 1. Shape sorting machine should be affordable(less cost,low maintenance).
 2. Machine should be safety( not harmful for user)
 3. Machine should be easy to use.
-4. It should be efficient.
- 
+4. It should be efficient and automatic.
 
+### Problem Definition Version 1.1 ### 
 
+" Design a interactive and automatic shape sorting machine which should be safe,affordable,efficient,and user-friendly".
 
+### List of Constraints : 
 
+1. Cost of the machine should not exceed Rs 4000/-.
+2. The object should be sorted is sphere and cube.
+3. Dimension of the material to be sorted should be : for sphere r=5 cm and for cuboid side =5 cm.
+4. The machine should store 10 objects.
+  
+### Problem Definition Version 1.2 ###
+
+" Design a automatic shape sorting machine which should be safe,affordable,efficient and user friendly.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere and cube;sphere of radius 5 cm and cube of side 5 cm and the machine should store 10 objects". 
+
+### List of function : 
+
+1. The shape sorting machine should sort 1 object at a time. 
+2. The machine should sense the shape of the object.
+3. The object sorted are stored in storage boxes.
+
+### Problem Definition Version 1.3 ###
+
+" Design a innovative,attractive,interactive automatic shape sorting machine which should be affordable,safe,efficient and user friendly.The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere and cube;sphere of radius 5 cm and cube of side 5 cm and should store 10 objects and the material used for sorting is cardboard. The machine should sort 1 object at a time , it should sense the shape of the object and the object sorted are stored in storage boxes".
 
 
 
