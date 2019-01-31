@@ -20,3 +20,20 @@
 |8.| How many shape it has to sort at a time ? | It has to store one shape at a time | Function |
 |9.|What should the machine sence shape or colour ? | The machine Should sense shape | Function |
 |10.| Where the shapes separated should collect ? | It should separate the shapes into storage boxes | Function |  
+
+ ### Pair-wise Comparison Chart (PCC):
+
+Goals|Affordable|User friendly|Safety|Score|
+-|-|-|-|-
+Affordable|  *  | 1 |  0  |  1  |
+User friendly| 0 |  *  |  0  | 0  |
+Safety |  1  |  1  |  *  | 2  |
+
+
+
+
+
+
+
+
+
