@@ -33,6 +33,13 @@ Safety |  1  |  1  |  *  | 2  |
 1. Safety
 2. Affordable
 3. User friendly
+
+### List of Objectives :
+
+1. Shape sorting machine should be affordable(less cost,low maintenance).
+2. Machine should be safety( not harmful for user)
+3. Machine should be easy to use.
+4. It should be efficient.
  
 
 
