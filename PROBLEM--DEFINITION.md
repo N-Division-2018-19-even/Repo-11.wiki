@@ -18,21 +18,23 @@
 |6.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1. sphere : radius 5cm 2. cuboid : side 5cm | Constraint |
 |7.| What should be the maximum storage of the storage container ? | It has to store 10 objects ( sphere and cuboid ) | Constraint |
 |8.| How many shape it has to sort at a time ? | It has to store one shape at a time | Function |
-|9.|What should the machine sence shape or colour ? | The machine Should sense shape | Function |
+|9.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
 |10.| Where the shapes separated should collect ? | It should separate the shapes into storage boxes | Function |  
 
  ### Pair-wise Comparison Chart (PCC):
 
-Goals|Affordable|User friendly|Safety|Score|
--|-|-|-|-
-Affordable|  *  | 1 |  0  |  1  |
-User friendly| 0 |  *  |  0  | 0  |
-Safety |  1  |  1  |  *  | 2  |
+Goals|Affordable|User friendly|Safety|Maintenance|Score|
+-|-|-|-|-|-
+Affordable|  *  | 1 |  0  |  1  |  2  |
+User friendly| 0 |  *  |  0  | 0 | 0  |
+Safety |  1  |  1  |  *  | 1 | 3 |
+Maintenance | 0 | 1 | 0  | *  | 1  |
 
  Ranking of objectives is as follows ,
 1. Safety
 2. Affordable
-3. User friendly
+3. Maintenance
+4. User friendly
 
 ### List of Objectives :
 
