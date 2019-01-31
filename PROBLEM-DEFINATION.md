@@ -10,8 +10,8 @@
 
 | SL NO | QUESTIONS | ANSWERS | CATEGORY | 
 -|-|-|-|
-|1.| What type of materials we have to sort ? | We have to use cardboard as material | objective |   
-|2.| Is the storage should be automated ? | Yes. The storage should be automated | Objective |
+|1.| What type of materials bot have to sort ? | The bot have to sort materials made from cardboard | objective |   
+|2.| Should the storage be automated ? | Yes. The storage should be automated | Objective |
 |3.| Is working of the machine is through power supply or by any other means ? | Working of machine is through power supply |
 |4.| What is the maximum cost of the machine ? | max cost of the machine is 4000 | Constraints |
 |5.| What is the dimension of the material ? | The dimension of the shape 5cm for sphere and 5cm for cuboid | Constraints |
