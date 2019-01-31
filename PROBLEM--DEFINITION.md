@@ -48,13 +48,12 @@ Safety |  1  |  1  |  *  | 2  |
 ### List of Constraints : 
 
 1. Cost of the machine should not exceed Rs 4000/-.
-2. The object should be sorted is sphere and cube.
-3. Dimension of the material to be sorted should be : for sphere r=5 cm and for cuboid side =5 cm.
-4. The machine should store 10 objects.
+2. The object should be sorted is sphere of radius 5 cm and cube of side 5 cm.
+3. The machine should store 10 objects.
   
 ### Problem Definition Version 1.2 ###
 
-" Design a automatic shape sorting machine which should be safe,affordable,efficient and user friendly.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere and cube;sphere of radius 5 cm and cube of side 5 cm and the machine should store 10 objects". 
+" In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a automatic shape sorting machine which should be safe,affordable,efficient and user friendly.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of radius 5 cm and cube of side 5 cm and the machine should store 10 objects". 
 
 ### List of function : 
 
@@ -64,7 +63,7 @@ Safety |  1  |  1  |  *  | 2  |
 
 ### Problem Definition Version 1.3 ###
 
-" Design a innovative,attractive,interactive automatic shape sorting machine which should be affordable,safe,efficient and user friendly.The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere and cube;sphere of radius 5 cm and cube of side 5 cm and should store 10 objects and the material used for sorting is cardboard. The machine should sort 1 object at a time , it should sense the shape of the object and the object sorted are stored in storage boxes".
+" In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,attractive,interactive automatic shape sorting machine which should be affordable,safe,efficient and user friendly.The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of radius 5 cm and cube of side 5 cm,should store 10 objects and the material used for sorting is cardboard. The machine should sort 1 object at a time , it should sense the shape of the object and the object sorted are stored in storage boxes".
 
 
 
