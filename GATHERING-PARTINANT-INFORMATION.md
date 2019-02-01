@@ -67,6 +67,9 @@ The value of the high resistance box lies from 1Ω to 5000Ω or above while the 
 The construction of the box is simple and cheap. The resistance box is available in different designs. It is also used for testing and designing the circuit in the laboratory.
 
 
+![resistor box](https://cdn.sparkfun.com//assets/parts/6/1/7/1/10969-04.jpg)
+
+
    * ** 7. Dc Motor**
        A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
 DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
