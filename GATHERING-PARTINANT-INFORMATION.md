@@ -18,6 +18,7 @@
      A motherboard is basically a printed circuit board used to connect different parts of a computer like the central processing unit, memory, printer, mouse, keyboard, graphics card, and other peripherals through physical slots and interface connectors. If you’ve ever opened up your machine, you might’ve observed different lines going in various directions. These lines constitute a circuit used to allow communication between different hardware devices attached to the motherboard. Electrical signals carrying data information pass through these lines. The flow of current in the printed circuit board is similar to a normal circuit, though, less in voltage. The advantage is that it can be accommodated in less space than the conventional one.
 ** 2. Arduino Mego**
        Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+
 ![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
 
 
@@ -38,6 +39,9 @@ A US-style simple manual wire stripper is a pair of opposing blades much like sc
  Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
 An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current.
+
+
+
   * **5. Stepper Motor Driver**
      AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
 
@@ -56,6 +60,8 @@ Low Resistance box
 Fractional Resistance Box
 The value of the high resistance box lies from 1Ω to 5000Ω or above while the value of the low resistance box is between 1 to 500Ω. In fractional resistance box, the value of resistance is in the form of a fraction. The range of fractional box lies between 0.1Ω to 50Ω.
 The construction of the box is simple and cheap. The resistance box is available in different designs. It is also used for testing and designing the circuit in the laboratory.
+
+
    * ** 7. Dc Motor**
        A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
 DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
