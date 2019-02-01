@@ -11,12 +11,10 @@
 | SL NO | QUESTIONS | ANSWERS | CATEGORY | 
 -|-|-|-|
 |1.| What type of materials bot have to sort ? | The bot have to sort materials made from cardboard | objective |   
-|2.| whether the machine should be productive ? | Yes. the bot should be productive | objective |
+|2.| Whether the machine should be productive ? | Yes. The bot should be productive | objective |
 |3.| What should be the source of power supply ? | The machine should work on both AC and DC power supply | Objective |
-|4.| whether the bot should be portable or not? | No,it should not be portable | objective |
-|5.| Is maintenance is required ?| yes, it is required | objective |
-|6.| Is it should be affordable? | It should be affordable | objective |
-|7.| Whether the bot should be productive? | yes.It should be productive | objective |
+|4.| Is maintenance is required ?| yes, it is required | objective |
+|5.| Is it should be affordable? | It should be affordable | objective |
 |8.| What is the maximum cost of the machine ? | Maximum cost of the machine is 4000 | Constraint |
 |9.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
 |10.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1 sphere : diameter 5cm 2. cuboid : side 5cm | Constraint |
