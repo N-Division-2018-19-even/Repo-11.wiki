@@ -90,8 +90,11 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
         A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
 
 ![breadboard](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
-  
 
+##  9. Conveyor belt
+                A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more.  
+  
+![conveyor belt](https://img.brickowl.com/files/image_cache/larger/lego-conveyor-belt-part-4-2-353304.jpg)
 
 
  https://youtu.be/4|OEPh4uBcY
@@ -100,7 +103,7 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
  https://www.scribd.com/document
 ## 5.	Make sure that the information you collect are recent enough.
 	2019 dictonary.com, http://www.dictionary.com/browse/bibliography
- ## 6. What direct solutions are available for the need statement given for you?List all the solutions with images and brief description with proper citation.
+ ## 6.   What direct solutions are available for the need statement given for you?List all the solutions with images and brief description with proper citation.
 
 Ans  There are many solutions are available for shape and color sorting machines.We always pursuit product quality and customers satisfaction .
  One working prototype based on automatic color sorter machine:
