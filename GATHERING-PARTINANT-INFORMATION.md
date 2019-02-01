@@ -87,8 +87,19 @@ One working prototype based on automatic color sorter machine:
 
 2) https://www.sciencedirect.com/science/article/pii/S2215098616302105
 
-
-
+7. REFERENCES 
+  
+* https://hal.archives-ouvertes.fr>document
+* www.reserarchgate.net>publication
+* https://ieeexplor.ieee.org>document
+* https://www.diva-portal.org>sash>get
+* www.zapmeta.co.in/sorting+machines
+* www.anritsu.com
+* https://www.globalspec.com
+* https://youtu.be/4|OEPh4uBcY
+* https://youtu.be/F_4-iwNcRfu
+* https://hal.archives-ouvertes.fr/hal-01580863/document
+* https://www.scribd.com/document
 
 
 
