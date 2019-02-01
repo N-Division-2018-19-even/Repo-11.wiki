@@ -31,7 +31,7 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 ![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
 
 
-   ##   3.  Wire Strippe
+   ##   3.  Wire Stripper
        A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
    Contents
   	Types
@@ -49,7 +49,8 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 
      An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current![stepper motor]
 
-(https://cdn.sparkfun.com//assets/parts/5/3/9/7/10846-04.jpg)                           
+![stepper motor](https://images-na.ssl-images-amazon.com/images/I/51juHxSC45L._SX342_.jpg)
+
 
      ## 5. Stepper Motor Driver
           AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
