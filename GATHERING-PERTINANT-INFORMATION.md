@@ -99,9 +99,18 @@ One working prototype based on automatic color sorter machine:
 
 2) https://www.sciencedirect.com/science/article/pii/S2215098616302105
 
-|components|market price|online price|
+|components|market price(Rs)|online price(Rs)|
 -|-|-|
-|motherboard|
+|IR sensor|60|60|
+|stepper motor|263|249|
+|stepper motor drive|103|99|
+|DC motor|300|275|
+|bread board|78|70|
+|wire stripper|55|44|
+|conveyer belt|275|252|
+|jumper wire|75(for 20 pieces)|60|
+|resistor box|35|35|
+
 
 
 
