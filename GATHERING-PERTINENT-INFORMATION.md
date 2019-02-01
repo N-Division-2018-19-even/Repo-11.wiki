@@ -43,7 +43,8 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
   
 ![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
 
-     ##  4.Stepper Motor                                                                                   
+     ##  4.  Stepper Motor  
+     
            A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
      Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
@@ -52,8 +53,9 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 ![stepper motor](https://images-na.ssl-images-amazon.com/images/I/51juHxSC45L._SX342_.jpg)
 
 
-     ## 5. Stepper Motor Driver
-          AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
+    ##  5.  Stepper Motor Driver
+    
+             AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
 
       All AC Input stepper motor drivers feature Oriental Motor's advance microstepping (Smooth Drive) control. These drivers are available in pulse input or stored data (Network) types through our FLEX product group and offer electromagnetic brake control for vertical operations. 
 
@@ -67,8 +69,9 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 
 
 
-    ##   6. Resistance Box 
-          The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
+    ##  6.  Resistance Box 
+
+             The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
  The resistance box is of three types. They are
   High resistance Box
   Low Resistance box
@@ -80,18 +83,20 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 ![resistor box](https://cdn.sparkfun.com//assets/parts/6/1/7/1/10969-04.jpg)
 
 
-   ##   7. Dc Motor
-         A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
+   ##  7.  Dc Motor
+ 
+             A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
      DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
 
 ![dc motor](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
-  ##    8. Breadboard 
-        A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
+  ##    8.   Breadboard
+ 
+           A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
 
 ![breadboard](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
 
-##  9. Conveyor belt
+##   9.  Conveyor belt
                 A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more.  
   
 ![conveyor belt](https://img.brickowl.com/files/image_cache/larger/lego-conveyor-belt-part-4-2-353304.jpg)
