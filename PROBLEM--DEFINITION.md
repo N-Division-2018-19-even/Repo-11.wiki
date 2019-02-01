@@ -21,6 +21,12 @@
 |9.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
 |10.| Where the shapes separated should collect ? | It should separate the shapes into storage boxes | Function |  
 
+## * **Obtain the information through basic survey and customer  interaction and arrive at requirements**
+ |  OBSERVATION AND FROM LIL SURVEY | REQUIREMENTS |
+ - | - | -
+| Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3kg |
+| Based on the cost of other sorting machine in the market | cost of the sorting machine should not exceed 4000rs |
+
  ### Pair-wise Comparison Chart (PCC):
 
 Goals|Affordable|User friendly|Safety|Maintenance|Score|
