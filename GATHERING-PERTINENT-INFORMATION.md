@@ -1,11 +1,11 @@
  ##    Sorting equipment is used to separate dissimilar items into predetermined groupings as part of an automated process. There are many different types of sorting machines. Kick sorters move parts, items, or cartons from one side of conveyor to another. Paddle sorters and pop-up sorters also move items, but are bidirectional. Paddle sorters use a system of overhead paddles while pop-up sorters use powered rollers that are rise and fall between parallel belts. Cross belt sorters can handle a wide variety of products, regardless of size, weight and surface characteristics. When integrated with other equipment, cross belt sorters cancan also perform dispensing, identification, and labeling operations. Large, complex sorting equipment can also be incorporated into order fulfillment systems for items such as books, compact discs (CDs), and shrink-wrapped software. 
 # Gathering Pertinent Information
  ## 1.What kind of information source are to be searched?
--To find what are similar type of machine which sort things or rather we can say materials ,the necessary source which we have to explor is by using means of Youtube to a;; the basic information we need to get about the existing machine.
+-To find what are similar type of machine which sort things or rather we can say materials ,the necessary source which we have to explore is by using means of YouTube to a;; the basic information we need to get about the existing machine.
 ## 2.	What are the existing solutions to the problem?
--Remove all impurities,low operating cost,optimal rate of return .Quick and easy installation.Qu## ###ality oriented.
+-Remove all impurities,low operating cost,optimal rate of return .Quick and easy installation .Quality oriented.
  ## 3.	Have you gone through any DIY projects?
-  Youtube
+  YouTube
  https://hal.archives-ouvertes.fr>document
  www.reserarchgate.net>publication
  https://ieeexplor.ieee.org>document
@@ -20,13 +20,13 @@
 ![ir sensor](https://5.imimg.com/data5/LX/JQ/MY-6870535/obstacle-avoidance-sensor-500x500.jpg)
 
 
- ##  2. Arduino Mego                                                                
+ ##  2. Arduino Mego
           Arduino is an open-source hardware and software company, project and user community that designs and  
-manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects   that can sense and control both physically and digitally. Its products are licensed under the GNU Lesser General Public  
+manufactures single-board micro controllers and micro-controller kits for building digital devices and interactive objects   that can sense and control both physically and digitally. Its products are licensed under the GNU Lesser General Public  
  License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software  
  distribution by anyone. Arduino boards are available commercially in preassembled form or as do-it-yourself (DIY) kits.  
 
-Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project..
+Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The micro-controllers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project..
 
 ![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
 
@@ -44,7 +44,7 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 ![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
 
      ## 4.Stepper Motor
-     A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+     A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
      Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
      An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current![stepper motor]
