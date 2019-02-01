@@ -10,19 +10,19 @@
 
 | SL NO | QUESTIONS | ANSWERS | CATEGORY | 
 -|-|-|-|
-|1.| What type of materials bot have to sort ? | The bot have to sort materials made from cardboard | objective |   
-|2.| Whether the machine should be productive ? | Yes. The bot should be productive | objective |
+|1.| What type of materials bot have to sort ? | The bot have to sort materials made from cardboard | Objective |   
+|2.| Whether the machine should be productive ? | Yes. The bot should be productive | Objective |
 |3.| What should be the source of power supply ? | The machine should work on both AC and DC power supply | Objective |
-|4.| Is maintenance is required ?| yes, it is required | objective |
-|5.| Is it should be affordable? | It should be affordable | objective |
+|4.| Is maintenance is required ?| yes, it is required | Objective |
+|5.| Is the machine should be affordable? | It should be affordable | Objective |
 |6.| What is the maximum cost of the machine ? | Maximum cost of the machine is 4000 | Constraint |
 |7.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
-|8.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1 sphere : diameter 5cm 2. cuboid : side 5cm | Constraint |
+|8.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1 sphere : diameter 5 cm 2. cuboid : side 5 cm | Constraint |
 |9.| What should be the maximum storage of the storage container ? | It has to store 10 objects ( sphere and cuboid ) | Constraint |
 |10.| How many shape it has to sort at a time ? | It has to sort one shape at a time | Function |
 |11.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
 |12.|  Is the storage is needed? | The storage should be there | Function |
-|13. | Where the product have been separated to ? | The compartments should require to separate the products |  Function  
+|13. | Where the separated products are collected ? | The products separated are collected through compartments.|  Function  
 
 
 ## * **Obtain the information through basic survey and customer  interaction and arrive at requirements**
@@ -31,50 +31,59 @@
 | Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3kg |
 | Based on the cost of other sorting machine in the market | cost of the sorting machine should not exceed 4000rs |
 
- ### Pair-wise Comparison Chart(PCC):
+### List of Objectives :
+
+1. Shape sorting machine should be affordable(less cost).
+2. Machine should be Productive.
+3. Machine should be well maintained.
+4. machine should work through power supply. 
+5. The material used for sorting is cardboard.
+
+
+### Pair-wise Comparison Chart(PCC):
 Goals|Affordable|productive|power supply|Maintenance|Score|
 -|-|-|-|-|-
 Affordable|  *  | 0 |  0  |  0  |  0 |
 Productive| 1 |  *  |  0  | 1 | 2 |
 power supply |  1  |  1  |  *  | 1 | 3 |
 Maintenance | 1 | 0 | 0  | *  | 1 |
+Material used| 1 | 1 | 0 |  1  |  3
 
  Ranking of objectives is as follows ,
 1. Power supply
-2. Productive
-3. Maintenance
-4. Affordable
+2. Material used
+3. Productive
+4. Maintenance
+5. Affordable
 
-### List of Objectives :
-
-1. Shape sorting machine should be affordable(less cost)
-2. Machine should be Productive.
-3. Machine should be well maintained.
-4. machine should work through power supply. 
 
 ### Problem Definition Version 1.1 ### 
 
-  " In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process. Design a interactive and automatic shape sorting machine which should be safe,affordable,efficient,and user-friendly".
+  " In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process. Design a interactive shape sorting machine which should be affordable,productive,well-maintained and it should work through power supply ".
 
 ### List of Constraints : 
 
 1. Cost of the machine should not exceed Rs 4000/-.
-2. The object should be sorted is sphere of diameter 5 cm and cube of side 5 cm.
+2. The object should be sorted is sphere and cube.
 3. The machine should store 10 objects.
+4. The dimension of the objects to be sorted is for sphere-diameter = 5 cm and for cube-side=5 cm.
   
 ### Problem Definition Version 1.2 ###
 
-" In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a automatic shape sorting machine which should be safe,affordable,efficient and user friendly.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of diameter 5 cm and cube of side 5 cm and the machine should store 10 objects". 
+" In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a interactive shape sorting machine which should be affordable,productive,well-maintained,machine should work through power supply and the material used is cardboard.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of diameter 5 cm and cube of side 5 cm and the machine should store 10 objects". 
 
 ### List of function : 
 
 1. The shape sorting machine should sort 1 object at a time. 
 2. The machine should sense the shape of the object.
-3. The object sorted are stored in storage boxes.
+3. The storage should be required.
+4. The separated products are collected through compartments. 
+
 
 ### Problem Definition Version 1.3 ###
 
-" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,attractive,interactive automatic shape sorting machine which should be affordable,safe,efficient and user friendly.The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects and the material used for sorting is cardboard. The machine should sort 1 object at a time , it should sense the shape of the object and the object sorted are stored in storage boxes**".
+" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required and the products separated are collected through compartments**".
+
 
 
 
