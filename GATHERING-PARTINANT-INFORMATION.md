@@ -40,7 +40,7 @@ A US-style simple manual wire stripper is a pair of opposing blades much like sc
 
 An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current.
 
-
+![stepper motor](https://cdn.sparkfun.com//assets/parts/5/3/9/7/10846-04.jpg)
 
   * **5. Stepper Motor Driver**
      AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
