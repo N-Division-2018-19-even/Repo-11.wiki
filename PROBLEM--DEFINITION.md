@@ -25,7 +25,7 @@
 |13. | Where the separated products are collected ? | The products separated are collected through compartments.|  Function  
 
 
-## * **Obtain the information through basic survey and customer  interaction and arrive at requirements**
+##  **Obtain the information through basic survey and customer  interaction and arrive at requirements**
  |  OBSERVATION AND FROM Lit. SURVEY  | REQUIREMENTS |
  -|-|
 | Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3kg |
