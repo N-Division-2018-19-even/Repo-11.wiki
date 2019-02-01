@@ -56,7 +56,7 @@ Maintenance | 0 | 1 | 0  | *  | 1  |
 ### List of Constraints : 
 
 1. Cost of the machine should not exceed Rs 4000/-.
-2. The object should be sorted is sphere of radius 5 cm and cube of side 5 cm.
+2. The object should be sorted is sphere of diameter 5 cm and cube of side 5 cm.
 3. The machine should store 10 objects.
   
 ### Problem Definition Version 1.2 ###
