@@ -15,14 +15,15 @@
 |3.| What should be the source of power supply ? | The machine should work on both AC and DC power supply | Objective |
 |4.| Is maintenance is required ?| yes, it is required | objective |
 |5.| Is it should be affordable? | It should be affordable | objective |
-|8.| What is the maximum cost of the machine ? | Maximum cost of the machine is 4000 | Constraint |
-|9.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
-|10.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1 sphere : diameter 5cm 2. cuboid : side 5cm | Constraint |
-|11.| What should be the maximum storage of the storage container ? | It has to store 10 objects ( sphere and cuboid ) | Constraint |
-|12.| How many shape it has to sort at a time ? | It has to sort one shape at a time | Function |
-|13.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
-|14.| Where the shapes separated objects should collect ? | It should separate the shapes into storage boxes | Function |
-|13.|  Is the storage is needed? | the storage should be there | Function |
+|6.| What is the maximum cost of the machine ? | Maximum cost of the machine is 4000 | Constraint |
+|7.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
+|8.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1 sphere : diameter 5cm 2. cuboid : side 5cm | Constraint |
+|9.| What should be the maximum storage of the storage container ? | It has to store 10 objects ( sphere and cuboid ) | Constraint |
+|10.| How many shape it has to sort at a time ? | It has to sort one shape at a time | Function |
+|11.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
+|12.|  Is the storage is needed? | The storage should be there | Function |
+|13. | Where the product have been separated to ? | The compartments should require to separate the products |  Function  
+
 
 ## * **Obtain the information through basic survey and customer  interaction and arrive at requirements**
  |  OBSERVATION AND FROM Lit. SURVEY  | REQUIREMENTS |
@@ -30,8 +31,7 @@
 | Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3kg |
 | Based on the cost of other sorting machine in the market | cost of the sorting machine should not exceed 4000rs |
 
- ### Pair-wise Comparison Chart (PCC):
-
+ ### Pair-wise Comparison Chart(PCC):
 Goals|Affordable|productive|power supply|Maintenance|Score|
 -|-|-|-|-|-
 Affordable|  *  | 0 |  0  |  0  |  0 |
