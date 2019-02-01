@@ -17,7 +17,7 @@
 |5.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
 |6.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1. sphere : radius 5cm 2. cuboid : side 5cm | Constraint |
 |7.| What should be the maximum storage of the storage container ? | It has to store 10 objects ( sphere and cuboid ) | Constraint |
-|8.| How many shape it has to sort at a time ? | It has to store one shape at a time | Function |
+|8.| How many shape it has to sort at a time ? | It has to sort one shape at a time | Function |
 |9.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
 |10.| Where the shapes separated should collect ? | It should separate the shapes into storage boxes | Function |  
 
