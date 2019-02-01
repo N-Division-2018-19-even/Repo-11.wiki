@@ -21,13 +21,9 @@
 3. Wire Stripper
        A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
 Contents
-1	Types
-1.1	Manual
-1.2	Compound Automatic
-1.3	Laser Wire Stripper
-2	Gallery
-3	References
-4	See also
+	Types
+1	Manual
+2	Compound Automatic
 Types
 Manual
 A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. This allows the user to match the notch size to the wire size, thereby eliminating the need for twisting, but can only be used on wire sizes that approximately match one of the notches. Once the device is clamped on, the remainder of the wire can simply be pulled out, leaving the insulation behind.
@@ -37,16 +33,12 @@ European-style wire strippers look more like a notched pincer, with a grab that 
 Compound Automatic
 The compound automatic wire stripper was first patented in 1915 by Stuart G. Wood of Brooklyn, NY.[1] The design was refined by Herman Gerhard Jan Voogd of the Netherlands eliminating the awkward 4 bar mechanism taking on the general outline that it has kept since.[2] Wood, now of Rockville IL, added reinforcements, replaceable blades, and blade stops in 1943[3] The 1943 design was also equipped to block the halves open after stripping to avoid crushing the freshly stripped wire as it returned to its rest position. A second actuation released the mechanism to return to the rest position. The action was further refined by Wood[4] and finally, in 1959, by Eugene D. Hindenburg of DeKalb, IL.[5] The 1959 refinement of the action shifted the sequence of operations so that the stripping blades opened before any other part of the mechanism began to return to the rest position while the clamping jaws retraced the sequence of operation, remaining closed until the handles were fully released.
 
-When engaged, a compound automatic wire stripper first simultaneously grips the wire in one side and in the other side closes its shaped blades cutting the insulation around the conductor. After the sides have completed their strokes the two sides of the mechanism spread apart to push the cut tube of insulation from the end of the conductor. To use it, one simply places the wire in the jaws at the cutting slot matching the size of the conductor and squeezes the handles together. This device allows even a novice to strip most wires very quickly. The compound automatic wire stripper's cutter must be short, because it causes the jaws to twist, as described by Wood in the 1943 patent. All wire strippers are inherently limited to those wire sizes the cutting jaw notches will accommodate. A compound automatic wire stripper's short cutter limits it to fewer notches and a smaller range of wire sizes than most other types of wire strippers. The accuracy of the cutting blade opening determines the smallest conductor that can be reliably stripped. If the cutter opening is to small it will impinge on the conductor causing excess friction and more tension than the wire can withstand. If the cutter opening is too large the tension required to tear the remaining annulus of uncut insulation may be greater than the wire can withstand. Some models have an adjustable grip tension, to adjust the clamping force of the gripping jaw. The knob below the jaw on the yellow automatic strippers in the image below is a grip tension adjustment. Although in principle applicable to wire of any size, compound automatic wire strippers that are widely available have cutters that can accommodate conductors in a range of sizes no larger than 8 AWG nor smaller than 26 AWG, but not the entire range.
-
-Laser Wire Stripper
-A laser wire stripper is a computer-controlled machine, much like a CNC router, which uses a laser to burn off the insulation of the wire. Laser wire stripping machines are used mostly for very fine gauge wires since they do not damage the conductor. A typical CO2 laser wire stripping machine should be capable of stripping the insulation from any size wire.
- 3.Stepper Motor
-    A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+* **  4.Stepper Motor**
+*     A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
  Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
 An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current.
- 5. Stepper Motor Driver
+  * **5. Stepper Motor Driver**
  AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
 
 All AC Input stepper motor drivers feature Oriental Motor's advance microstepping (Smooth Drive) control. These drivers are available in pulse input or stored data (Network) types through our FLEX product group and offer electromagnetic brake control for vertical operations. 
@@ -56,7 +48,7 @@ Utilize the AlphaStep Closed Loop drivers on all our Actuator based products as 
 Pulse Input, Pulse Input with RS-485 Communications or Stored Data (Network) 
 Single Phase or Three Phase Input
 Closed Loop or Open Loop
- 6. Resistance Box 
+ * ** 6. Resistance Box **
      The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
 The resistance box is of three types. They are
 High resistance Box
@@ -64,14 +56,14 @@ Low Resistance box
 Fractional Resistance Box
 The value of the high resistance box lies from 1Ω to 5000Ω or above while the value of the low resistance box is between 1 to 500Ω. In fractional resistance box, the value of resistance is in the form of a fraction. The range of fractional box lies between 0.1Ω to 50Ω.
 The construction of the box is simple and cheap. The resistance box is available in different designs. It is also used for testing and designing the circuit in the laboratory.
- 7. Dc Motor
+  * **7. Dc Motor**
    A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
 DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
-8. Breadboard 
-  A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
-DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
+* ** 8. Breadboard** 
+  A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
+  
 
-Gallery
+
 
 * https://youtu.be/4|OEPh4uBcY
 * https://youtu.be/F_4-iwNcRfu
