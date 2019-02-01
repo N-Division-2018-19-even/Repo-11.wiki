@@ -52,6 +52,11 @@ Utilize the AlphaStep Closed Loop drivers on all our Actuator based products as 
 Pulse Input, Pulse Input with RS-485 Communications or Stored Data (Network) 
 Single Phase or Three Phase Input
 Closed Loop or Open Loop
+
+![stepper motor drive](https://core-electronics.com.au/media/catalog/product/t/b/tb6600-stepper-motor-driver.jpg)
+
+
+
   * ** 6. Resistance Box **
          The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
 The resistance box is of three types. They are
