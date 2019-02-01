@@ -18,7 +18,7 @@
      A motherboard is basically a printed circuit board used to connect different parts of a computer like the central processing unit, memory, printer, mouse, keyboard, graphics card, and other peripherals through physical slots and interface connectors. If you’ve ever opened up your machine, you might’ve observed different lines going in various directions. These lines constitute a circuit used to allow communication between different hardware devices attached to the motherboard. Electrical signals carrying data information pass through these lines. The flow of current in the printed circuit board is similar to a normal circuit, though, less in voltage. The advantage is that it can be accommodated in less space than the conventional one.
 ** 2. Arduino Mego**
        Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
- **3. Wire Stripper**
+   *  **3. Wire Stripper**
        A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
 Contents
 	Types
@@ -28,7 +28,7 @@ Types
 Manual
 A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. This allows the user to match the notch size to the wire size, thereby eliminating the need for twisting, but can only be used on wire sizes that approximately match one of the notches. Once the device is clamped on, the remainder of the wire can simply be pulled out, leaving the insulation behind.
 
- * ** 4.Stepper Motor**
+  * ** 4.Stepper Motor**
         A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
  Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
@@ -43,7 +43,7 @@ Utilize the AlphaStep Closed Loop drivers on all our Actuator based products as 
 Pulse Input, Pulse Input with RS-485 Communications or Stored Data (Network) 
 Single Phase or Three Phase Input
 Closed Loop or Open Loop
- * ** 6. Resistance Box **
+  * ** 6. Resistance Box **
          The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
 The resistance box is of three types. They are
 High resistance Box
@@ -51,10 +51,10 @@ Low Resistance box
 Fractional Resistance Box
 The value of the high resistance box lies from 1Ω to 5000Ω or above while the value of the low resistance box is between 1 to 500Ω. In fractional resistance box, the value of resistance is in the form of a fraction. The range of fractional box lies between 0.1Ω to 50Ω.
 The construction of the box is simple and cheap. The resistance box is available in different designs. It is also used for testing and designing the circuit in the laboratory.
-  * ** 7. Dc Motor**
+   * ** 7. Dc Motor**
        A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
 DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
-    * **8. Breadboard **
+   * **8. Breadboard **
       A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
   
 
