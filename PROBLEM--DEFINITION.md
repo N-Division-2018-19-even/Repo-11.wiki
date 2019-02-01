@@ -1,5 +1,5 @@
-1.Need Statement: Shape sorting Machine  
-2.Designers:   
+1. **Need Statement**:   In a cargo warehouse there is a need of sorting different packages based on shape and color . The warehouse manager is wishing to automate this process 
+ 2. Designers:   
 
                 1.  Monisha M Keni 
                 2.  Sharadhi Rai   
