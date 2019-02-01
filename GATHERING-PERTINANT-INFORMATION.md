@@ -100,6 +100,11 @@ One working prototype based on automatic color sorter machine:
 
 2) https://www.sciencedirect.com/science/article/pii/S2215098616302105
 
+
+
+
+
+
 7. REFERENCES 
   
 * https://hal.archives-ouvertes.fr>document
