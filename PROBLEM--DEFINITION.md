@@ -31,15 +31,6 @@
 | Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3kg |
 | Based on the cost of other sorting machine in the market | cost of the sorting machine should not exceed 4000rs |
 
-### List of Objectives :
-
-1. Shape sorting machine should be affordable(less cost).
-2. Machine should be Productive.
-3. Machine should be well maintained.
-4. machine should work through power supply. 
-5. The material used for sorting is cardboard.
-
-
 ### Pair-wise Comparison Chart(PCC):
 Goals|Affordable|productive|power supply|Maintenance|Score|
 -|-|-|-|-|-
@@ -56,6 +47,13 @@ Material used| 1 | 1 | 0 |  1  |  3
 4. Maintenance
 5. Affordable
 
+### List of Objectives :
+
+1. Shape sorting machine should be affordable(less cost).
+2. Machine should be Productive.
+3. Machine should be well maintained.
+4. machine should work through power supply. 
+5. The material used for sorting is cardboard.
 
 ### Problem Definition Version 1.1 ### 
 
