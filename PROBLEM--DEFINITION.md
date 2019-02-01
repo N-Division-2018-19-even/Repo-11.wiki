@@ -70,7 +70,7 @@ Material used| 1 | 1 | 0 |  1  |  3
 
 " In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a interactive shape sorting machine which should be affordable,productive,well-maintained,machine should work through power supply and the material used is cardboard.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of diameter 5 cm and cube of side 5 cm and the machine should store 10 objects". 
 
-### List of function : 
+### List of functions : 
 
 1. The shape sorting machine should sort 1 object at a time. 
 2. The machine should sense the shape of the object.
