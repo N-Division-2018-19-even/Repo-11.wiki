@@ -31,7 +31,7 @@
 | Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3kg |
 | Based on the cost of other sorting machine in the market | cost of the sorting machine should not exceed 4000rs |
 
-### Pair-wise Comparison Chart(PCC):
+### Pair-wise Comparison Chart (PCC):
 Goals|Affordable|productive|power supply|Maintenance|Score|
 -|-|-|-|-|-
 Affordable|  *  | 0 |  0  |  0  |  0 |
