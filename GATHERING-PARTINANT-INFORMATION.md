@@ -18,6 +18,9 @@
      A motherboard is basically a printed circuit board used to connect different parts of a computer like the central processing unit, memory, printer, mouse, keyboard, graphics card, and other peripherals through physical slots and interface connectors. If you’ve ever opened up your machine, you might’ve observed different lines going in various directions. These lines constitute a circuit used to allow communication between different hardware devices attached to the motherboard. Electrical signals carrying data information pass through these lines. The flow of current in the printed circuit board is similar to a normal circuit, though, less in voltage. The advantage is that it can be accommodated in less space than the conventional one.
 ** 2. Arduino Mego**
        Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
+
+
    *  **3. Wire Stripper**
        A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
 Contents
@@ -27,6 +30,8 @@ Contents
 Types
 Manual
 A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. This allows the user to match the notch size to the wire size, thereby eliminating the need for twisting, but can only be used on wire sizes that approximately match one of the notches. Once the device is clamped on, the remainder of the wire can simply be pulled out, leaving the insulation behind.
+
+![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
 
   * ** 4.Stepper Motor**
         A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
@@ -74,7 +79,9 @@ One working prototype based on automatic color sorter machine:
 
 1) https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
-2)https://www.sciencedirect.com/science/article/pii/S2215098616302105
+2) https://www.sciencedirect.com/science/article/pii/S2215098616302105
+
+
 
 
 
