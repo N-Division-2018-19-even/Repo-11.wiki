@@ -16,13 +16,13 @@
 ## 4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out 
  ## 1. IR sensor
 ### An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor
-## 2. Arduino Mego ##
-      ###  Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+ ## 2. Arduino Mego 
+       ### Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 
 ![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
 
 
-   *  **3. Wire Stripper**
+  ##  3. Wire Strippe
       ###  A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
 ### Contents
 ### 	Types
@@ -34,7 +34,7 @@
 
 ![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
 
-  * ** 4.Stepper Motor**
+   ## 4.Stepper Motor
        ###  A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 ###  Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
@@ -42,7 +42,7 @@
 
 ![stepper motor](https://cdn.sparkfun.com//assets/parts/5/3/9/7/10846-04.jpg)
 
-  * **5. Stepper Motor Driver**
+  ## 5. Stepper Motor Driver
     ###  AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
 
 ### All AC Input stepper motor drivers feature Oriental Motor's advance microstepping (Smooth Drive) control. These drivers are available in pulse input or stored data (Network) types through our FLEX product group and offer electromagnetic brake control for vertical operations. 
@@ -57,7 +57,7 @@
 
 
 
-  * ** 6. Resistance Box **
+   ## 6. Resistance Box 
          ### The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
 ### The resistance box is of three types. They are
 ### High resistance Box
@@ -70,13 +70,13 @@
 ![resistor box](https://cdn.sparkfun.com//assets/parts/6/1/7/1/10969-04.jpg)
 
 
-   * ** 7. Dc Motor**
+##     7. Dc Motor
        ### A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
 ### DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
 
 ![dc motor](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
-   * **8. Breadboard **
+   ## 8. Breadboard 
       ### A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
 
 ![breadboard](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
@@ -116,7 +116,7 @@ Ans    ### There are many solutions are available for shape and color sorting ma
 
 
 
-7. REFERENCES 
+## 7. REFERENCES 
   
 * https://hal.archives-ouvertes.fr>document
 * www.reserarchgate.net>publication
