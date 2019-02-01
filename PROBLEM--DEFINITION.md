@@ -15,7 +15,7 @@
 |3.| What should be the source of power supply ? | The machine should work on both AC and DC power supply | Objective |
 |4.| What is the maximum cost of the machine ? | Maximum cost of the machine is 4000 | Constraint |
 |5.| What type of shape we have to sort ? | We have to sort sphere and cuboid | Constraint |
-|6.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1. sphere : radius 5cm 2. cuboid : side 5cm | Constraint |
+|6.| What should be the dimension of the material to be sorted ? | The dimension of the material to be sorted should be 1. sphere : diameter 5cm 2. cuboid : side 5cm | Constraint |
 |7.| What should be the maximum storage of the storage container ? | It has to store 10 objects ( sphere and cuboid ) | Constraint |
 |8.| How many shape it has to sort at a time ? | It has to sort one shape at a time | Function |
 |9.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
@@ -61,7 +61,7 @@ Maintenance | 0 | 1 | 0  | *  | 1  |
   
 ### Problem Definition Version 1.2 ###
 
-" In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a automatic shape sorting machine which should be safe,affordable,efficient and user friendly.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of radius 5 cm and cube of side 5 cm and the machine should store 10 objects". 
+" In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a automatic shape sorting machine which should be safe,affordable,efficient and user friendly.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of diameter 5 cm and cube of side 5 cm and the machine should store 10 objects". 
 
 ### List of function : 
 
@@ -71,7 +71,7 @@ Maintenance | 0 | 1 | 0  | *  | 1  |
 
 ### Problem Definition Version 1.3 ###
 
-" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,attractive,interactive automatic shape sorting machine which should be affordable,safe,efficient and user friendly.The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of radius 5 cm and cube of side 5 cm,should store 10 objects and the material used for sorting is cardboard. The machine should sort 1 object at a time , it should sense the shape of the object and the object sorted are stored in storage boxes**".
+" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,attractive,interactive automatic shape sorting machine which should be affordable,safe,efficient and user friendly.The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects and the material used for sorting is cardboard. The machine should sort 1 object at a time , it should sense the shape of the object and the object sorted are stored in storage boxes**".
 
 
 
