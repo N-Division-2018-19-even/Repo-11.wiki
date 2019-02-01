@@ -50,3 +50,16 @@ Gallery
 * https://www.scribd.com/document
 ## 5.	Make sure that the information you collect are recent enough.
 *	2019 dictonary.com, http://www.dictionary.com/browse/bibliography
+ ## 6. What direct solutions are available for the need statement given for you?List all the solutions with images and brief description with proper citation.
+
+Ans    There are many solutions are available for shape and color sorting machines.We always pursuit product quality and customers satisfaction.
+One working prototype based on automatic color sorter machine:
+                           TCS230 sensor was used to detect the color of the product and the PIC165F628A micro controller was used to control the overall process.The identification of the color based on the frequency analysis of the output of TCS230 sensor.Two conveyor belts were used,each controlled by separate DC motors.The first belt is for placing the product to be analyzed by the color sensor and the second belt is for moving the container,having separated compartments in order to separate products.The experimental results promise that the prototype will fulfill the needs for higher production and precise quality in the field of automation. 
+
+
+
+
+
+
+
+
