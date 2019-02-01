@@ -16,10 +16,10 @@
 ## 4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out 
  **1. Motherboard** 
      A motherboard is basically a printed circuit board used to connect different parts of a computer like the central processing unit, memory, printer, mouse, keyboard, graphics card, and other peripherals through physical slots and interface connectors. If you’ve ever opened up your machine, you might’ve observed different lines going in various directions. These lines constitute a circuit used to allow communication between different hardware devices attached to the motherboard. Electrical signals carrying data information pass through these lines. The flow of current in the printed circuit board is similar to a normal circuit, though, less in voltage. The advantage is that it can be accommodated in less space than the conventional one.
-** 2. Arduino Mego**
-       Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+  * Arduino Mego
+       ###  Arduino is an open-source hardware and software company, project and user community that designs and manufactures single-board microcontrollers and microcontroller kits for building digital devices and interactive objects that can sense and control both physically and digitally.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 
-![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
+ ![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
 
 
    *  **3. Wire Stripper**
