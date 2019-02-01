@@ -78,6 +78,8 @@ DC motors were the first type widely used, since they could be powered from exis
 
    * **8. Breadboard **
       A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
+
+![breadboard](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
   
 
 
