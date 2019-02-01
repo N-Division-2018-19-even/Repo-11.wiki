@@ -43,8 +43,8 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
   
 ![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
 
-     ##  4.Stepper Motor
-     A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+     ##  4.Stepper Motor                                                                                   
+           A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
      Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
      An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current![stepper motor]
