@@ -32,8 +32,8 @@
 
 
     *  3.  Wire Stripper
-       **A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
-   Contents**
+      ** A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.**
+   **Contents**
  Types
    1 Manua
    2 Compound Automatic
@@ -45,21 +45,21 @@
 
       * 4.  Stepper Motor  
      
-          ** A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
-     Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
+          ** A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.**
+     **Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.**
 
-     An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current![stepper motor]**
+     **An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current![stepper motor]**
 
 ![stepper motor](https://images-na.ssl-images-amazon.com/images/I/51juHxSC45L._SX342_.jpg)
 
 
   *  5.  Stepper Motor Driver
     
-             **AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
+             **AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.**
 
-      All AC Input stepper motor drivers feature Oriental Motor's advance microstepping (Smooth Drive) control. These drivers are available in pulse input or stored data (Network) types through our FLEX product group and offer electromagnetic brake control for vertical operations. 
+      **All AC Input stepper motor drivers feature Oriental Motor's advance microstepping (Smooth Drive) control. These drivers are available in pulse input or stored data (Network) types through our FLEX product group and offer electromagnetic brake control for vertical operations. **
 
-     Utilize the AlphaStep Closed Loop drivers on all our Actuator based products as a common platform to simplify wiring, improve machine performance and Networking.**
+     **Utilize the AlphaStep Closed Loop drivers on all our Actuator based products as a common platform to simplify wiring, improve machine performance and Networking.**
 
   **Pulse Input, Pulse Input with RS-485 Communications or Stored Data (Network) 
     Single Phase or Three Phase Input
