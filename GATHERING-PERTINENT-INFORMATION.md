@@ -32,14 +32,14 @@
 
 
     *  3.  Wire Stripper
-     **  A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.**
+       **A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.****
    **Contents**
-  	**Types**
-   **1	Manual**
-   **2	Compound Automatic**
-   **Types**
-   **Manual**
-    **A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. This allows the user to match the notch size to the wire size, thereby eliminating the need for twisting, but can only be used on wire sizes that approximately match one of the notches. Once the device is clamped on, the remainder of the wire can simply be pulled out, leaving the insulation behind.**
+ Types
+   1 Manua
+   2 Compound Automatic
+   Types
+   Manual
+   ** A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. This allows the user to match the notch size to the wire size, thereby eliminating the need for twisting, but can only be used on wire sizes that approximately match one of the notches. Once the device is clamped on, the remainder of the wire can simply be pulled out, leaving the insulation behind.**
   
 ![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
 
