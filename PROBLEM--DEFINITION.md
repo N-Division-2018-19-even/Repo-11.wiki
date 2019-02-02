@@ -22,8 +22,8 @@
 |10.| How many shape it has to sort at a time ? | It has to sort one shape at a time | Function |
 |11.|What should the machine sense shape or color ? | The machine Should sense shape | Function |
 |12.|  Is the storage needed before sorting ? | The storage should be there before sorting | Function |
-|13. | Where the separated products are collected ? | The products separated are collected through compartments.|  Function  
-
+|13. | Where the separated products are collected ? | The products separated are collected through compartments.|  Function  |
+|14.| Whether the shape sorting machine should notify the completion of sorting process ? | yes,the machine should give notification . | Function  | 
 
 ##  **Obtain the information through basic survey and customer  interaction and arrive at requirements**
  |  OBSERVATION AND FROM Lit. SURVEY  | REQUIREMENTS |
@@ -76,12 +76,13 @@ Material used| 1 | 1 | 0 |  1  |  3
 2. The machine should sense the shape of the object.
 3. The storage is required before sorting.
 4. The separated products are collected through compartments. 
+5. The machine should give notification when the process is completed.
 
 
 ### Problem Definition Version 1.3 ###
 
-" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting and the products separated are collected through compartments**".
-
+" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting , the products separated are collected through compartments and the machine should 
+give notification when the process is completed ** ".
 
 
 
