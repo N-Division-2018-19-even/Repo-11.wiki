@@ -6,13 +6,13 @@
 -Remove all impurities,low operating cost,optimal rate of return .Quick and easy installation .Quality oriented.
  ## 3.	Have you gone through any DIY projects?
   YouTube
- https://hal.archives-ouvertes.fr>document
- www.reserarchgate.net>publication
- https://ieeexplor.ieee.org>document
- https://www.diva-portal.org>sash>get
- www.zapmeta.co.in/sorting+machines
- www.anritsu.com
- https://www.globalspec.com
+##  https://hal.archives-ouvertes.fr>document
+##  www.reserarchgate.net>publication
+##  https://ieeexplor.ieee.org>document
+##  https://www.diva-portal.org>sash>get
+##  www.zapmeta.co.in/sorting+machines
+##  www.anritsu.com
+##  https://www.globalspec.com
   ##  4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out 
  * 1. IR sensor                                                              
       **An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.**
