@@ -28,8 +28,8 @@
 ##  **Obtain the information through basic survey and customer  interaction and arrive at requirements**
  |  OBSERVATION AND FROM Lit. SURVEY  | REQUIREMENTS |
  -|-|
-| Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3kg |
-| Based on the cost of other sorting machine in the market | cost of the sorting machine should not exceed 4000rs |
+| Based on the weight of other sorting machines and the weight that user can easily carry | The total weight of sorting machine should not exceed 3 kg |
+| Based on the cost of other sorting machine in the market | cost of the sorting machine should not exceed Rs 4000/-. |
 
 ### Pair-wise Comparison Chart (PCC):
 Goals|Affordable|productive|power supply|Maintenance|Score|
@@ -81,7 +81,7 @@ Material used| 1 | 1 | 0 |  1  |  3
 
 ### Problem Definition Version 1.3 ###
 
-**" In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting , the products separated are collected through compartments and the machine should give notification when the process is completed ".**
+**" In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting , the products separated are collected through compartments and the machine should give notification when the sorting process is completed ".**
 
 
 
