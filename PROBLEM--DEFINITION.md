@@ -49,7 +49,7 @@ Material used| 1 | 1 | 0 |  1  |  3
 
 ### List of Objectives :
 
-1. Shape sorting machine should be affordable(less cost).
+1. Shape sorting machine should be affordable.
 2. Machine should be Productive.
 3. Machine should be well maintained.
 4. machine should work through power supply. 
@@ -64,7 +64,7 @@ Material used| 1 | 1 | 0 |  1  |  3
 1. Cost of the machine should not exceed Rs 4000/-.
 2. The object should be sorted is sphere and cube.
 3. The machine should store 10 objects.
-4. The dimension of the objects to be sorted is for sphere-diameter = 5 cm and for cube-side=5 cm.
+4. The dimension of the objects to be sorted is; for sphere,diameter = 5 cm and for cube,side=5 cm.
   
 ### Problem Definition Version 1.2 ###
 
