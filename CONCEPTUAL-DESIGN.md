@@ -12,26 +12,27 @@
 
 ![Black box](https://user-images.githubusercontent.com/46962832/52522249-a7a13a80-2ca8-11e9-90b9-c27c6e1ed183.png)
 
-USER INTERACTIONS : |   | Loading   |    
-|-|-|-|            
-|  Steps     |     USER ACTION  |  SYSTEM BEHAVIOR  |                                                                                   
-|-|-|-|                       
-| 1   |                                                         | Indicate container empty to user |                                                                          
-|  2  |    Loading Objects                                     |                                  |                                                       
-| 3  |                                                              | Accept objects ( sphere and cube ) |                                  
-| 4  |                                                              | Store objects (sphere and cube ) |                     
-|     |   Controlling Unit                      |                                            
-|   steps   |   USER ACTION | SYSTEM BEHAVIOR  |                                 
-|   1  |  Input signal to start sorting |   |                                    
-|  2  |   |     Move objects on conveyor belt  |                                 
-| 3 |     |   sense the shape of the object |                                                     
-| 4 |     |   Sort the objects on the basis of shape |                             
-|              |   DISPENSER   |                                                      
-| STEPS |  USER ACTION  |    SYSTEM BEHAVIOR    |                                            
-|  1  |                 |     Collect the sorted objects in different container    |                            
-| 2  |       |                           Notify when the sorting is completed |                                             
-|  3  |         |  Move the filled container                        |                                       
-|    4     |     Collect the container    |            |                                                           
+USER INTERACTIONS :                                                             
+| Loading|    
+ -|-|-|            
+|Steps|USER ACTION|SYSTEM BEHAVIOUR|                                                                                   
+-|-|-|                       
+|1| |Indicate container empty to user|                                                                          
+|2|Loading Objects||                                                       
+|3|| Accept objects ( sphere and cube ) |                                  
+|4|| Store objects (sphere and cube ) |                     
+||Controlling Unit|                                            
+|steps|USER ACTION|SYSTEM BEHAVIOUR|                                 
+|1|Input signal to start sorting||                                    
+|2||Move objects on conveyor belt|                                 
+|3||sense the shape of the object|                                                     
+|4||Sort the objects on the basis of shape|                             
+||DISPENSER|                                                      
+|Steps|USER ACTION|SYSTEM BEHAVIOUR|                                                           
+|1||Collect the sorted objects in different container|                                            
+|2||Notify when the sorting is completed|                                                                  
+|3||Move the filled container|                                                                  
+|4|Collect the container||                                                                        
 
 ## Functional Tree : ##
 
