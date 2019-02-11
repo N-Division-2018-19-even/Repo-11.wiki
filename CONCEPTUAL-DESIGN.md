@@ -12,9 +12,7 @@
 
 ![Black box](https://user-images.githubusercontent.com/46962832/52522249-a7a13a80-2ca8-11e9-90b9-c27c6e1ed183.png)
 
-USER INTERACTIONS : 
-
-|   | Loading   |    
+USER INTERACTIONS : |   | Loading   |    
 |-|-|-|            
 |  Steps     |     USER ACTION  |  SYSTEM BEHAVIOR  |                                                                                   
 |-|-|-|                       
