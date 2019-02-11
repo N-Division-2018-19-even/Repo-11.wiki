@@ -21,18 +21,18 @@
 
 
   ## 2. Arduino Mego
-          **Arduino is an open-source hardware and software company, project and user community that designs and  **
-**manufactures single-board micro controllers and micro-controller kits for building digital devices and interactive objects   that can sense and control both physically and digitally. Its products are licensed under the GNU Lesser General Public  **
- **License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software  **
- **distribution by anyone. Arduino boards are available commercially in preassembled form or as do-it-yourself (DIY) kits.  **
+         ###  Arduino is an open-source hardware and software company, project and user community that designs and  
+### manufactures single-board micro controllers and micro-controller kits for building digital devices and interactive objects   that can sense and control both physically and digitally. Its products are licensed under the GNU Lesser General Public   
+###  License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software  
+###  distribution by anyone. Arduino boards are available commercially in preassembled form or as do-it-yourself (DIY) kits.  
 
-**Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The micro-controllers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project..**
+###    Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The micro-controllers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project.
 
 ![arduino](https://ph-test-11.slatic.net/p/2/arduino-mega-2560-r3-motherboard-with-usb-cable-9033-2387245-1f9e974ca6f00abca539ef594a610426-catalog.jpg_340x340q80.jpg_.webp)
 
 
      ##  3.  Wire Stripper
-###        A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
+###  A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
   ###  Contents
 ###  Types
 ###    1 Manua
@@ -46,9 +46,9 @@
       ## 4.  Stepper Motor  
      
           ###  A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
-###      Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
+###    Stepper motor performance is strongly dependent on the driver circuit. Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance. To overcome the inductance and switch the windings quickly, one must increase the drive voltage. This leads further to the necessity of limiting the current that these high voltages may otherwise induce.
 
-###      An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current![stepper motor]
+###   An additional limitation, often comparable to the effects of inductance, is the back-EMF of the motor. As the motor's rotor turns, a sinusoidal voltage is generated proportional to the speed (step rate). This AC voltage is subtracted from the voltage waveform available to induce a change in the current![stepper motor]
 
 ![stepper motor](https://images-na.ssl-images-amazon.com/images/I/51juHxSC45L._SX342_.jpg)
 
@@ -57,13 +57,13 @@
     
             ###  AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
 
-###       All AC Input stepper motor drivers feature Oriental Motor's advance microstepping (Smooth Drive) control. These drivers are available in pulse input or stored data (Network) types through our FLEX product group and offer electromagnetic brake control for vertical operations. 
+###   All AC Input stepper motor drivers feature Oriental Motor's advance microstepping (Smooth Drive) control. These drivers are available in pulse input or stored data (Network) types through our FLEX product group and offer electromagnetic brake control for vertical operations. 
 
-###      Utilize the AlphaStep Closed Loop drivers on all our Actuator based products as a common platform to simplify wiring, improve machine performance and Networking.
+###   Utilize the AlphaStep Closed Loop drivers on all our Actuator based products as a common platform to simplify wiring, improve machine performance and Networking.
 
-  **Pulse Input, Pulse Input with RS-485 Communications or Stored Data (Network) 
-    Single Phase or Three Phase Input
-    Closed Loop or Open Loop**
+    ### Pulse Input, Pulse Input with RS-485 Communications or Stored Data (Network) 
+###     Single Phase or Three Phase Input
+###     Closed Loop or Open Loop
 
 ![stepper motor drive](https://core-electronics.com.au/media/catalog/product/t/b/tb6600-stepper-motor-driver.jpg)
 
@@ -86,7 +86,7 @@
      ## 7.  Dc Motor
  
            ###   A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
-###       DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
+###  DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
 
 ![dc motor](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
@@ -110,9 +110,9 @@
 	2019 dictonary.com, http://www.dictionary.com/browse/bibliography
  ## 6.   What direct solutions are available for the need statement given for you?List all the solutions with images and brief description with proper citation.
 
-Ans  There are many solutions are available for shape and color sorting machines.We always pursuit product quality and customers satisfaction .
-     One working prototype based on automatic color sorter machine:
-                  TCS230 sensor was used to detect the color of the product and the PIC165F628A micro controller was used to control the overall process.The identification of the color based on the frequency analysis of the output of TCS230 sensor.Two conveyor belts were used,each controlled by separate DC motors.The first belt is for placing the product to be analyzed by the color sensor and the second belt is for moving the container,having separated compartments in order to separate products.The experimental results promise that the prototype will fulfill the needs for higher production and precise quality in the field of automation. 
+### Ans  There are many solutions are available for shape and color sorting machines.We always pursuit product quality and customers satisfaction .
+###      One working prototype based on automatic color sorter machine:
+###                   TCS230 sensor was used to detect the color of the product and the PIC165F628A micro controller was used to control the overall process.The identification of the color based on the frequency analysis of the output of TCS230 sensor.Two conveyor belts were used,each controlled by separate DC motors.The first belt is for placing the product to be analyzed by the color sensor and the second belt is for moving the container,having separated compartments in order to separate products.The experimental results promise that the prototype will fulfill the needs for higher production and precise quality in the field of automation. 
 
 1) https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
