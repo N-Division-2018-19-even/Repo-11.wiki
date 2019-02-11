@@ -32,13 +32,13 @@
 
 
      ##  3.  Wire Stripper
-      ** A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.**
-   **Contents**
- Types
-   1 Manua
-   2 Compound Automatic
-   Types
-   Manual
+###        A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
+  ###  Contents
+###  Types
+###    1 Manua
+###    2 Compound Automatic
+###    Types
+###    Manual
    ###  A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. This allows the user to match the notch size to the wire size, thereby eliminating the need for twisting, but can only be used on wire sizes that approximately match one of the notches. Once the device is clamped on, the remainder of the wire can simply be pulled out, leaving the insulation behind.
   
 ![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
@@ -90,14 +90,14 @@
 
 ![dc motor](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
-     * 8.   Breadboard
+      ## 8.   Breadboard
 
-          ** A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows**
+          ###  A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
 
 ![breadboard](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
 
-  *  9.  Conveyor belt
-                **A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more.  **
+   ##  9.  Conveyor belt
+               ### A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more.  
   
 ![conveyor belt](https://img.brickowl.com/files/image_cache/larger/lego-conveyor-belt-part-4-2-353304.jpg)
 
