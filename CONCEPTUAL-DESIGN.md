@@ -43,8 +43,14 @@ USER INTERACTIONS : |   | Loading   |
 ![glass box representation](https://user-images.githubusercontent.com/46962832/52522333-f69b9f80-2ca9-11e9-9831-de04190e1d5a.png)
 
 
+###  MORPHOLOGICAL CHART :  
 
-
+| SL NO | FUNCTIONS | MEAN 1 | MEAN 2 | MEAN 3 | MEAN 4 |                                      
+|-|-|-|-|-                               
+| 1. | Sense shape of objects | Automatic sensing by programing | Contolling through touch screen | Commanding through voice recorder |                           
+| 2. | Sort Shapes | Robotic Arm |                                                  
+| 3. | Notify | Light | Sound | Top Sorting |                                                 
+| 4. | Despenser | Mechanical push | Gate | Slider |                                                 
 
 
 
