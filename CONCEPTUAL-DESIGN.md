@@ -16,24 +16,19 @@ USER INTERACTIONS :
 
 |   | Loading   |    
 |-|-|-|            
-
- |  Steps     |     USER ACTION  |  SYSTEM BEHAVIOUR  |                                                                                   
+|  Steps     |     USER ACTION  |  SYSTEM BEHAVIOUR  |                                                                                   
 |-|-|-|                       
-   | 1   |                                                         | Indicate container empty to user |                                                                          
- |  2  |    Loading Objects                                     |                                  |                                                       
+| 1   |                                                         | Indicate container empty to user |                                                                          
+|  2  |    Loading Objects                                     |                                  |                                                       
 | 3  |                                                              | Accept objects ( sphere and cube ) |                                  
 | 4  |                                                              | Store objects (sphere and cube ) |                     
-
-
 |     |   Controlling Unit                      |                                            
 |   steps   |   USER ACTION | SYSTEM BEHAVIOUR  |                                 
 |   1  |  Input signal to start sorting |   |                                    
 |  2  |   |     Move objects on conveyor belt  |                                 
 | 3 |     |   sense the shape of the object |                                                     
-| 4 |     |   Sort the objects on the basis of shape |                                     
-
-                                                                           
- |              |   DISPENSOR   |                                                      
+| 4 |     |   Sort the objects on the basis of shape |                             
+|              |   DISPENSOR   |                                                      
 | STEPS |  USER ACTION  |    SYSTEM BEHAVIOUR    |                                            
 |  1  |                 |     Collect the sorted objects in different container    |                            
 | 2  |       |                           Notify when the sorting is completed |                                             
