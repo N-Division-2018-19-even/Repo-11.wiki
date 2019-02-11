@@ -1,6 +1,6 @@
 **PROBLEM DEFINITION VERSION 1.3**
 
-" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through the power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting , the products separated are collected through compartments and the machine should give notification when the sorting process is completed.**"
+" **In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through the power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting,the products separated are collected through compartments and the machine should give notification when the sorting process is completed.**"
 
 ## Black Box Representation : ##
 
@@ -16,20 +16,20 @@ USER INTERACTIONS :
 
 |   | Loading   |    
 |-|-|-|            
-|  Steps     |     USER ACTION  |  SYSTEM BEHAVIOUR  |                                                                                   
+|  Steps     |     USER ACTION  |  SYSTEM BEHAVIOR  |                                                                                   
 |-|-|-|                       
 | 1   |                                                         | Indicate container empty to user |                                                                          
 |  2  |    Loading Objects                                     |                                  |                                                       
 | 3  |                                                              | Accept objects ( sphere and cube ) |                                  
 | 4  |                                                              | Store objects (sphere and cube ) |                     
 |     |   Controlling Unit                      |                                            
-|   steps   |   USER ACTION | SYSTEM BEHAVIOUR  |                                 
+|   steps   |   USER ACTION | SYSTEM BEHAVIOR  |                                 
 |   1  |  Input signal to start sorting |   |                                    
 |  2  |   |     Move objects on conveyor belt  |                                 
 | 3 |     |   sense the shape of the object |                                                     
 | 4 |     |   Sort the objects on the basis of shape |                             
-|              |   DISPENSOR   |                                                      
-| STEPS |  USER ACTION  |    SYSTEM BEHAVIOUR    |                                            
+|              |   DISPENSER   |                                                      
+| STEPS |  USER ACTION  |    SYSTEM BEHAVIOR    |                                            
 |  1  |                 |     Collect the sorted objects in different container    |                            
 | 2  |       |                           Notify when the sorting is completed |                                             
 |  3  |         |  Move the filled container                        |                                       
