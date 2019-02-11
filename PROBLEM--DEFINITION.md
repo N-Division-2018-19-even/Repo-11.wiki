@@ -40,7 +40,7 @@ power supply |  1  |  1  |  *  | 1 | 3 |
 Maintenance | 1 | 0 | 0  | *  | 1 |
 Material used| 1 | 1 | 0 |  1  |  3
 
- Ranking of objectives is as follows ,
+ Ranking of objectives is as follows: 
 1. Power supply
 2. Material used
 3. Productive
