@@ -12,7 +12,7 @@
 
 ![B B 1](https://user-images.githubusercontent.com/46962832/52659608-b21b3880-2f23-11e9-87f8-ed2f5cf15518.png)
 
-## Main Function of a System:
+## Main Functions of a System:
 
 1. Loading : to accept and store the object before sorting.
 2. Controlling unit : the process of sensing and sorting of a shape controlled by power. 
