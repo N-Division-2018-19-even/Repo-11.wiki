@@ -49,7 +49,7 @@
 |SL no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|                                                               
 -|-|-|-|-|-                                                    
 |1.|Sense shape of objects|Automatic sensing by programing|Contolling through touch screen|Commanding through voice recorder|                                              
-|2.|Sort Shapes|Robotic Arm|                                                                    
+|2.|Sort Shapes|Robotic Arm|Piston|                                                                    
 |3.|Notify|Light|Sound|Stop Sorting|                                                            
 |4.|Despenser|Mechanical push|Gate|Slider|                                                              
 
