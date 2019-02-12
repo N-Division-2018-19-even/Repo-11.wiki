@@ -55,8 +55,18 @@
 
 ## Minimum Four Concepts :
 
+### Design Idea 1:
+
 ![idea 1](https://user-images.githubusercontent.com/46962832/52650529-6d39d680-2f10-11e9-917d-05240c13b83a.jpg)
 
- 
+ ### Design Idea 2:
+
+
+
+### Design Idea 3:
+
+
+
+### Design Idea 4:
 
 
