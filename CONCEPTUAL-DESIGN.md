@@ -53,10 +53,10 @@
 |3.|Notify|Light|Sound|Stop Sorting|                                                            
 |4.|Dispenser|Mechanical push|Gate|Slider|                                                              
 
+## Minimum Four Concepts :
 
 
 
-
-
+ 
 
 
