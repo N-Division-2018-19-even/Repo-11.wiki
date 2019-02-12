@@ -59,15 +59,33 @@
 
 ![idea 1](https://user-images.githubusercontent.com/46962832/52650529-6d39d680-2f10-11e9-917d-05240c13b83a.jpg)
 
- ### Design Idea 2:
+#### -> Shape sorting using sensor and conveyor belt .
+#### -> Hand operated trigger.
+#### -> Storing sorted objects using compartments.
+
+### Design Idea 2:
 
 ![idea 2](https://user-images.githubusercontent.com/46962832/52652254-ce16de00-2f13-11e9-856f-3c45911856e0.jpg)
+
+#### -> Objects(sphere and cube ) stored before sorting.
+#### -> Sensor will sense the shape and then sorted and conveyer belt required for moving objects.
+#### -> Sorted objects are stored using compartment.
+
 
 ### Design Idea 3:
 
 
 
+
+#### -> Funnel type storage before sorting.
+#### -> Two conveyors used here,one for moving objects to get sensed and sorted ,and other for hold storage boxes to separate sorted objects.
+#### -> Box type compartment will be there in conveyer to hold only one object in one compartment.   
+
 ### Design Idea 4:
 
 
 ![idea 4](https://user-images.githubusercontent.com/46962832/52652586-6a40e500-2f14-11e9-91ee-6f269e1c1aa8.jpg)
+
+
+
+
