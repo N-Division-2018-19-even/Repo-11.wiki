@@ -12,7 +12,13 @@
 
 ![Black box](https://user-images.githubusercontent.com/46962832/52522249-a7a13a80-2ca8-11e9-90b9-c27c6e1ed183.png)
 
-## USER INTERACTIONS :                                                                                          
+## Main Function of a System:
+
+1. Loading : to accept and store the object before sorting.
+2. Controlling unit : the process of sensing and sorting of a shape controlled by power. 
+3. Dispensing unit : which dispense and stores the sorted objects (sphere and cube).
+
+## User Interaction and System Behavior Table :                                                                                          
                                         
 ||**Loading**||                                     
  -|-|-|           
@@ -44,7 +50,7 @@
 ![glass box representation](https://user-images.githubusercontent.com/46962832/52522333-f69b9f80-2ca9-11e9-9831-de04190e1d5a.png)
 
 
-###  MORPHOLOGICAL CHART :  
+###  Morphological Chart :  
 
 |SL no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|                                                               
 -|-|-|-|-|-                                                    
