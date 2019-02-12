@@ -51,7 +51,7 @@
 |1.|Sense shape of objects|Automatic sensing by programing|Contolling through touch screen|Commanding through voice recorder|                                              
 |2.|Sort Shapes|Robotic Arm|Piston|                                                                    
 |3.|Notify|Light|Sound|Stop Sorting|                                                            
-|4.|Despenser|Mechanical push|Gate|Slider|                                                              
+|4.|Dispenser|Mechanical push|Gate|Slider|                                                              
 
 
 
