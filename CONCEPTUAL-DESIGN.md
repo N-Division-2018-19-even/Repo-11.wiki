@@ -61,7 +61,7 @@
 
  ### Design Idea 2:
 
-
+![idea 2](https://user-images.githubusercontent.com/46962832/52652254-ce16de00-2f13-11e9-856f-3c45911856e0.jpg)
 
 ### Design Idea 3:
 
