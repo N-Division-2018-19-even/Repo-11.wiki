@@ -54,10 +54,10 @@
 
 |SL no|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|                                                               
 -|-|-|-|-|-                                                    
-|1.|Sense shape of objects|Automatic sensing by programing|Contolling through touch screen|Commanding through voice recorder|                                              
-|2.|Sort Shapes|Robotic Arm|Piston|Clips|                                                                   
-|3.|Notify|Light|Sound|Stop Sorting|                                                            
-|4.|Dispenser|Mechanical push|Gate|Slider|                                                              
+|1.|Sense shape of objects|Automatic sensing by programming|Controlling through touch screen|Commanding through voice recorder| using sensors |                                             
+|2.|Sort Shapes|Robotic Arm|Piston|Clips| Mechanical push                                                                  
+|3.|Notify|Light|Sound|Stop Sorting| LED display|                                                           
+|4.|Dispenser|Mechanical push|Gate|Slider| compartments |                                                             
 
 ## Minimum Four Concepts :
 
@@ -84,7 +84,7 @@
 
 #### -> Funnel type storage before sorting.
 #### -> Two conveyors used here,one for moving objects to get sensed and sorted ,and other for hold storage boxes to separate sorted objects.
-#### -> Box type compartment will be there in conveyer to hold only one object in one compartment.   
+#### -> Box type compartment will be there in conveyer 1 to hold only one object in one compartment.   
 
 ## Design Idea 4:
 
