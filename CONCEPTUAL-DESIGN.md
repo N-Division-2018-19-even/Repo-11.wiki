@@ -10,7 +10,7 @@
 | 2. | Unsorted objects (sphere and cube ) | sorted objects |
 | 3. | Data | Notification |
 
-![B B 1](https://user-images.githubusercontent.com/46962832/52659608-b21b3880-2f23-11e9-87f8-ed2f5cf15518.png)
+![black box](https://user-images.githubusercontent.com/46962832/52698856-66f03c80-2f9a-11e9-94e3-ffb1ba79b5ce.png)
 
 ## Main Functions of a System:
 
