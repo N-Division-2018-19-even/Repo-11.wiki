@@ -8,6 +8,18 @@
 | Maintenance | 7 |                           
 | Affordable | 6 |                                         
 
+### PUGH CHART : 
+
+|OBJECTIVES|WEIGHT-AGE|DESIGN IDEA 1|DESIGHN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
+-|-|-|-|-|-
+|Material used|9|+|++|Datum|+|
+|Power supply|10|0|0|Datum|0|
+|Productive|8|+|++|Datum|+|
+|Maintenance|7|-|+|Datum|-|
+|Affordable|6|-|-|Datum|-|
+|+ score||17|47|0|17|
+|- score||3|6|0|13|
+|Total||4|41|0|4|
 
 ## Justification of Pugh chart : 
 
