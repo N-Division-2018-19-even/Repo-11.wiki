@@ -1,3 +1,14 @@
+### WEIGHTS ASSIGNED TO PRIORITISED OBJECTIVES : 
+
+| OBJECTIVES | WEIGHT-AGE |                                       
+-|-                                                        
+| Material | 9 |                                       
+| Power Supply | 10 |                         
+| Productive | 8 |                       
+| Maintenance | 7 |                           
+| Affordable | 6 |                                         
+
+
 ## Justification of Pugh chart : 
 
 | Design Idea No. | Objective | Score Given | Justification |
