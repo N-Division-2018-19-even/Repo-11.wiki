@@ -75,4 +75,13 @@ The best concept selected is Design Idea 2 :-
 
 | | Sub system 3 | | |
 -|-|-|-
-| | Sub system 1| Sub system 2 | Sub system 3| 
+| | Sub system 1| Sub system 2 | Sub system 3
+
+IDENTIFIED LIST OF SUBSYSTEMS :
+
+|SL NO|SUB SYSTEM NAME|
+-|-
+|1|User Interface|
+|2|Storing|
+|3|Sorting|
+|4|Dispensing|
