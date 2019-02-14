@@ -9,7 +9,7 @@
 | | Affordable | + | |
 | 2. | Power supply | ++ | It consumes very less power as compared to datum |
 | | Material used | 0 | In both designs also same objects are used |
-| | Productive |+ | The datum is more complicated and it is not worth as compared to this |
+| | Productive |++ | The datum is more complicated and it is not worth as compared to this |
 | | Maintenance | ++ | Here maintenance is easy because it is of smaller size and the component used are simple one |
 | | Affordable | ++ | here it is inexpensive compared to datum |  
 | 3. | Power supply |  0 | It consumes high power to complete the work |
