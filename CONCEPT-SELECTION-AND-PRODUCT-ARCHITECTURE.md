@@ -22,3 +22,24 @@
 | | Productive | - | It cannot be rated high compared to datum |
 | | Maintenance | + | It is easy to maintain the device as it is not too much complicated |
 | | Affordable | + | it is inexpensive as compared to datum |
+
+## Selected Design : 
+
+The best concept selected is Design Idea 2 :- 
+                                            It consumes less power to the completion of process.The components used for this are not expensive and we use less components to build it.The maintenance is also easier. Also it is productive compared to others.It is also feasible.
+
+## System Interaction Detail Table:
+
+| | Sub system 1 | | |
+-|-|-|-
+| | Sub system 2 | Sub system 3 |Sub system 4 |
+| Energy interaction | No | No | No |
+| Data interaction | Yes | No | Yes |
+| Material interaction | yes | No | yes |
+|Spatial interaction | yes | no | yes | 
+
+
+| | Sub system 2 | | |
+-|-|-|-
+| | Sub system 1 | Sub system 3 | Sub system 4 |
+  
