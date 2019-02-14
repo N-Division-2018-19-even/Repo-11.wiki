@@ -1,0 +1,24 @@
+## Justification of Pugh chart : 
+
+| Design Idea No. | Objective | Score Given | Justification |
+-|-|-|-
+| 1. |   Power supply | + | It consumes less power to complete the process than datum |
+|  | Material used | 0 | Both in datum and in this we use same cardboard material  |
+| | Productive | -- | compared to datum it's working is complicated |
+|  | Maintenance | - | It cannot be well maintained | 
+| | Affordable | + | |
+| 2. | Power supply | ++ | It consumes very less power as compared to datum |
+| | Material used | 0 | In both designs also same objects are used |
+| | Productive |+ | The datum is more complicated and it is not worth as compared to this |
+| | Maintenance | ++ | Here maintenance is easy because it is of smaller size and the component used are simple one |
+| | Affordable | ++ | here it is inexpensive compared to datum |  
+| 3. | Power supply |  0 | It consumes high power to complete the work |
+|  | Material used | 0 | Here we use same material like other designs |
+| Productive | 0 |  The working of the machine is also complicated and it's efficiency is less |
+| | Maintenance | 0 | It is difficult to maintain the whole device |
+| | Affordable | 0 | It is expensive as compared to other designs |
+| 4 | Power supply | + | It uses less power to work |
+| | Material used | 0 | we are using same material (cardboard) |
+| | Productive | - | It cannot be rated high compared to datum |
+| | Maintenance | + | It is easy to maintain the device as it is not too much complicated |
+| | Affordable | + | it is inexpensive as compared to datum |
