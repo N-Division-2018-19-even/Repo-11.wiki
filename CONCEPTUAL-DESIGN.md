@@ -63,7 +63,7 @@
 
 ## Design Idea 1:
 
-
+![D s 1](https://user-images.githubusercontent.com/46957281/52835621-2e24a480-310d-11e9-9b91-a27b450b725c.jpg)
 
 #### -> Shape sorting using sensor and conveyor belt.
 #### -> Hand operated trigger.
