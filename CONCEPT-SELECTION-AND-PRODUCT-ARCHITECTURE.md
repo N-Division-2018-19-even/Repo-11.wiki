@@ -1,6 +1,6 @@
 ### WEIGHTS ASSIGNED TO PRIORITISED OBJECTIVES : 
 
-| OBJECTIVES | WEIGHT-AGE |                                       
+| OBJECTIVES | WEIGHTAGE |                                       
 -|-                                                        
 | Material | 9 |                                       
 | Power Supply | 10 |                         
@@ -21,7 +21,7 @@
 |- score||13|6|0|13|
 |Total||4|41|0|4|
 
-## Justification of Pugh chart : 
+## Justification of Pugh chart:- 
 
 | Design Idea No. | Objective | Score Given | Justification |
 -|-|-|-
