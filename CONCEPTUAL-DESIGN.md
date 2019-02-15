@@ -65,14 +65,14 @@
 
 
 
-#### -> Shape sorting using sensor and conveyor belt .
+#### -> Shape sorting using sensor and conveyor belt.
 #### -> Hand operated trigger.
 #### -> Storing sorted objects using compartments.
 
 ## Design Idea 2:
 
 
-#### -> Objects(sphere and cube ) stored before sorting.
+#### -> Objects(sphere and cube)  stored before sorting.
 #### -> Sensor will sense the shape and then sorted and conveyer belt required for moving objects.
 #### -> Sorted objects are stored using compartment.
 
