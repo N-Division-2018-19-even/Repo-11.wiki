@@ -79,7 +79,7 @@ The best concept selected is Design Idea 2 :-
 
 IDENTIFIED LIST OF SUBSYSTEMS :
 
-|SL NO|SUB SYSTEM NAME|
+|Sl. No.|SUB SYSTEM NAME|
 -|-
 |1|User Interface|
 |2|Storing|
