@@ -71,7 +71,7 @@
 
 ## Design Idea 2:
 
-
+![ d s 2](https://user-images.githubusercontent.com/46957281/52835749-d0448c80-310d-11e9-988d-1deb929b9da0.jpg)
 #### -> Objects(sphere and cube)  stored before sorting.
 #### -> Sensor will sense the shape and then sorted and conveyor belt required for moving objects.
 #### -> Sorted objects are stored using compartment.
