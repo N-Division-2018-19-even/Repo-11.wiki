@@ -79,7 +79,7 @@
 
 ## Design Idea 3:
 
-
+![d s 3](https://user-images.githubusercontent.com/46957281/52835893-75f7fb80-310e-11e9-9445-41078e8f7127.jpg)
 
 #### -> Funnel type storage before sorting.
 #### -> Two conveyors used here,one for moving objects to get sensed and sorted ,and other for hold storage boxes to separate sorted objects.
