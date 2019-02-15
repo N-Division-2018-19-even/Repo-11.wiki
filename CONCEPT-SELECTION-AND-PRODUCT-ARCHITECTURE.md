@@ -49,7 +49,7 @@
 ## Selected Design : 
 
 The best concept selected is Design Idea 2 :- 
-                                            It consumes less power to the completion of process.The components used for this are not expensive and we use less components to build it.The maintenance is also easier. Also it is productive compared to others.It is also feasible.
+                                            It consumes less power for the completion of the process . The components used for this are not expensive and we use less components to build it.The maintenance is also easier compared to the other ideas . Also it is productive compared to others . It is also feasible.
 
 ## System Interaction Detail Table:
 
