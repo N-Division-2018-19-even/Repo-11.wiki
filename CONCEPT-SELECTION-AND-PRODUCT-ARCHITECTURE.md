@@ -18,7 +18,7 @@
 |Maintenance|7|-|+|Datum|-|
 |Affordable|6|-|-|Datum|-|
 |+ score||17|47|0|17|
-|- score||3|6|0|13|
+|- score||13|6|0|13|
 |Total||4|41|0|4|
 
 ## Justification of Pugh chart : 
