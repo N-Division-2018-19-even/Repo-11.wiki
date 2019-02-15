@@ -65,25 +65,27 @@
 
 ![D s 1](https://user-images.githubusercontent.com/46957281/52835621-2e24a480-310d-11e9-9b91-a27b450b725c.jpg)
 
-#### -> Shape sorting using sensor and conveyor belt.
-#### -> Hand operated trigger.
-#### -> Storing sorted objects using compartments.
+#### -> Shape sorting using computer vision system .
+#### -> piston  operated trigger for movement of object from storage.
+#### -> Storing sorted objects using rotating disc type compartment.
 
 ## Design Idea 2:
 
 ![ d s 2](https://user-images.githubusercontent.com/46957281/52835749-d0448c80-310d-11e9-988d-1deb929b9da0.jpg)
-#### -> Objects(sphere and cube)  stored before sorting.
-#### -> Sensor will sense the shape and then sorted and conveyor belt required for moving objects.
-#### -> Sorted objects are stored using compartment.
+
+
+#### -> Funnel type storage before sorting.
+#### -> cube is detected by sensor,then piston will move it to container and sphere will moved through conveyer belt to sphere storage 
+#### -> storing sorted objects in container.
 
 
 ## Design Idea 3:
 
 ![d s 3](https://user-images.githubusercontent.com/46957281/52835893-75f7fb80-310e-11e9-9445-41078e8f7127.jpg)
 
-#### -> Funnel type storage before sorting.
-#### -> Two conveyors used here,one for moving objects to get sensed and sorted ,and other for hold storage boxes to separate sorted objects.
-#### -> Box type compartment will be there in conveyor 1 to hold only one object in one compartment.   
+#### -> picking the objects from container using robotic arm.
+#### -> computer vision system software , sensors is used for sorting sphere and cube.
+#### -> seperate    
 
 ## Design Idea 4:
 
