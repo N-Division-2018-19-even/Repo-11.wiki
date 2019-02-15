@@ -73,7 +73,7 @@
 
 
 #### -> Objects(sphere and cube)  stored before sorting.
-#### -> Sensor will sense the shape and then sorted and conveyer belt required for moving objects.
+#### -> Sensor will sense the shape and then sorted and conveyor belt required for moving objects.
 #### -> Sorted objects are stored using compartment.
 
 
@@ -83,7 +83,7 @@
 
 #### -> Funnel type storage before sorting.
 #### -> Two conveyors used here,one for moving objects to get sensed and sorted ,and other for hold storage boxes to separate sorted objects.
-#### -> Box type compartment will be there in conveyer 1 to hold only one object in one compartment.   
+#### -> Box type compartment will be there in conveyor 1 to hold only one object in one compartment.   
 
 ## Design Idea 4:
 
@@ -91,7 +91,7 @@
 
 
 
-#### -> Sorting using sensor and four conveyer belts
-#### -> Objects sorted are stored in compartment which is attached to conveyer belt.
+#### -> Sorting using sensor and four conveyor belts.
+#### -> Objects sorted are stored in compartment which is attached to conveyor belt.
 #### -> Sorted objects again get sorted if the container contains mixed shapes.
 
