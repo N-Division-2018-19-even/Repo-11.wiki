@@ -51,6 +51,16 @@
 The best concept selected is Design Idea 2 :- 
                                             It consumes less power for the completion of the process . The components used for this are not expensive and we use less components to build it.The maintenance is also easier compared to the other ideas . Also it is productive compared to others . It is also feasible.
 
+IDENTIFIED LIST OF SUBSYSTEMS :
+
+|Sl. No.|SUB SYSTEM NAME|
+-|-
+|1|Loading|
+|2|Sensing|
+|3|Sorting|
+|4|Dispensing|
+
+
 ## System Interaction Detail Table:
 
 | | Sub system 1 | | |
@@ -66,7 +76,7 @@ The best concept selected is Design Idea 2 :-
 -|-|-|-
 | | Sub system 1 | Sub system 3 | Sub system 4 |
 | Energy interaction | | | |
-| Data interaction | | |
+| Data interaction | | | |
 | Material interaction | | | |
 | Spatial interaction | | | | 
 
@@ -75,13 +85,18 @@ The best concept selected is Design Idea 2 :-
 
 | | Sub system 3 | | |
 -|-|-|-
-| | Sub system 1| Sub system 2 | Sub system 3
+| | Sub system 1| Sub system 2 | Sub system 4 |
+| Energy interaction | | | |
+| Data interaction | | | |
+| Material interaction | | | |
+| Spatial interaction | | | |
 
-IDENTIFIED LIST OF SUBSYSTEMS :
 
-|Sl. No.|SUB SYSTEM NAME|
--|-
-|1|User Interface|
-|2|Storing|
-|3|Sorting|
-|4|Dispensing|
+| | Sub system 4 | | |
+-|-|-|-
+| | Sub system 1 | Sub system 2 | Sub system 4 |
+| Energy interaction | | | |
+| Data interaction | | | |
+| Material interaction | | | |
+| Spatial interaction | | | |  
+
