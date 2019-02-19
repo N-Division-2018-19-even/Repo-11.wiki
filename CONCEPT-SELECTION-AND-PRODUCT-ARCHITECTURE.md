@@ -51,7 +51,9 @@
 The best concept selected is Design Idea 2 :- 
                                             It consumes less power for the completion of the process . The components used for this are not expensive and we use less components to build it.The maintenance is also easier compared to the other ideas . Also it is productive compared to others . It is also feasible.
 
-IDENTIFIED LIST OF SUBSYSTEMS :
+![cluster](https://user-images.githubusercontent.com/46962832/53017428-f3f13500-3475-11e9-8014-f677f93313f4.png)
+
+IDENTIFIED LIST OF SUBSYSTEMS : 
 
 |Sl. No.|SUB SYSTEM NAME|
 -|-
@@ -72,6 +74,10 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 |Spatial interaction | yes | no | yes | 
 
 
+### Justification:
+
+
+
 | | Sub system 2 | | |
 -|-|-|-
 | | Sub system 1 | Sub system 3 | Sub system 4 |
@@ -79,6 +85,9 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | Data interaction | | | |
 | Material interaction | | | |
 | Spatial interaction | | | | 
+
+
+### Justification
 
 
 
@@ -92,6 +101,10 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | Spatial interaction | | | |
 
 
+### Justification:
+
+
+
 | | Sub system 4 | | |
 -|-|-|-
 | | Sub system 1 | Sub system 2 | Sub system 4 |
@@ -99,4 +112,8 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | Data interaction | | | |
 | Material interaction | | | |
 | Spatial interaction | | | |  
+
+
+### Justification:
+
 
