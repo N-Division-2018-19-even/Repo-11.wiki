@@ -77,7 +77,7 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | | Sub system 2 | Sub system 3 |Sub system 4 |
 | Energy interaction | yes | Yes | yes |
 | Data interaction | No | no | no |
-| Material interaction | yes | yes | yes |
+| Material interaction | yes | No | No |
 |Spatial interaction | yes | no | no | 
 
 
@@ -90,7 +90,7 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | | Sub system 1 | Sub system 3 | Sub system 4 |
 | Energy interaction |yes | yes |  yes |
 | Data interaction |no | yes| no |
-| Material interaction | yes | yes | yes |
+| Material interaction | yes | yes | No |
 | Spatial interaction | yes | yes | no | 
 
 
@@ -104,7 +104,7 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | | Sub system 1| Sub system 2 | Sub system 4 |
 | Energy interaction | yes | yes | yes |
 | Data interaction | no | yes | no |
-| Material interaction | yes | yes | yes|
+| Material interaction | No | yes | yes|
 | Spatial interaction | no | yes | yes |
 
 
@@ -117,7 +117,7 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | | Sub system 1 | Sub system 2 | Sub system 3 |
 | Energy interaction | yes | yes | yes |
 | Data interaction | yes | no | no |
-| Material interaction | yes | yes | yes|
+| Material interaction | No | No | yes|
 | Spatial interaction | no | no | yes |  
 
 
