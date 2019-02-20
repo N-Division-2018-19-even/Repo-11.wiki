@@ -16,35 +16,35 @@
 |Power supply|10|0|0|Datum|0|
 |Productive|8|+|++|Datum|+|
 |Maintenance|7|-|+|Datum|-|
-|Affordable|6|-|-|Datum|-|
-|+ score||17|47|0|17|
-|- score||13|6|0|13|
-|Total||4|41|0|4|
+|Affordable|6|-|+|Datum|-|
+|+ score||17|53|0|17|
+|- score||13|0|0|13|
+|Total||4|53|0|4|
 
 ## Justification of Pugh chart:- 
 
 | Design Idea No. | Objective | Score Given | Justification |
 -|-|-|-
-| 1. |   Power supply | + | It consumes less power to complete the process than datum |
-|  | Material used | 0 | Both in datum and in this we use same cardboard material  |
-| | Productive | -- | compared to datum it's working is complicated |
-|  | Maintenance | - | It cannot be well maintained | 
-| | Affordable | - | It is expensive|
-| 2. | Power supply | ++ | It consumes very less power as compared to datum |
-| | Material used | 0 | In both designs also same objects are used |
-| | Productive |++ | The datum is more complicated and it is not worth as compared to this |
-| | Maintenance | ++ | Here maintenance is easy because it is of smaller size and the component used are simple one |
-| | Affordable | ++ | here it is inexpensive compared to datum |  
-| 3. | Power supply |  0 | It consumes high power to complete the work |
-|  | Material used | 0 | Here we use same material like other designs |
-| Productive | 0 |  The working of the machine is also complicated and it's efficiency is less |
-| | Maintenance | 0 | It is difficult to maintain the whole device |
-| | Affordable | 0 | It is expensive as compared to other designs |
-| 4 | Power supply | + | It uses less power to work |
-| | Material used | 0 | we are using same material (cardboard) |
-| | Productive | - | It cannot be rated high compared to datum |
-| | Maintenance | + | It is easy to maintain the device as it is not too much complicated |
-| | Affordable | + | it is inexpensive as compared to datum |
+| 1. |   Power supply | 0 | Since both require power to work|
+|  | Material used | 9 | Compared to datum the material used here is not complex |
+| | Productive | 8 | compared to datum it's working is not complicated |
+|  | Maintenance | -7 | It cannot be well maintained | 
+| | Affordable | -6 | It is expensive|
+| 2. | Power supply | 0 | equal importance is given to both datum and design idea 2  |
+| | Material used | 18 | material used  here is not complex an working of it is simple  |
+| | Productive | 16 | Its working is more easier than datum and it worth's |
+| | Maintenance | 7 | Here maintenance is easy because it is of smaller size and the component used are simple one |
+| | Affordable | 6  | here it is inexpensive compared to datum |  
+| 3. | Power supply |  0 |   |
+|  | Material used | 0 |  |
+| Productive | 0 |  |
+| | Maintenance | 0 |  |
+| | Affordable | 0 | |
+| 4 | Power supply | 0 |Both given equal importance because both require power to work |
+| | Material used | 9  | Here we use simple components than in datum |
+| | Productive | 8 | As compared to datum it's working is easy |
+| | Maintenance | -7 | It is not easy to maintain as compared to datum |
+| | Affordable | -6 | it is expensive as compared to datum |
 
 ## Selected Design : 
 
