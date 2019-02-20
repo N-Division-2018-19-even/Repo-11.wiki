@@ -3,7 +3,7 @@
 
                 1.  Monisha M Keni 
                 2.  Sharadhi Rai   
-                3.  Saiprasanna kurgodi
+                3.  Saiprasanna Kuragodi
                 4.  Samarth Vernekar    
 3.Clients: Manikanta Poojar   
 4.Users: Customers,public.
