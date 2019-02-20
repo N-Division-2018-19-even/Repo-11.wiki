@@ -82,7 +82,7 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 
 
 ### Justification:
-
+                   There is electrical energy interaction between all four sub systems like loading,sensing,sorting and dispensing.No data interactions between loading to sensing,sorting and dispensing . Since the object passes there is material interactions between loading and sensing . Since loading and sensing are physically connected there is spatial interaction.There is no material interaction and physical connection between loading to sorting and dispensing. 
 
 
 | | Sub system 2 | | |
@@ -94,7 +94,8 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | Spatial interaction | yes | yes | no | 
 
 
-### Justification
+### Justification:
+                   Since there is energy supply is required for all sub systems there is energy interaction between sensing to loading,sorting,dispensing.There is no data interaction between sensing to sorting and dispensing.There is data interaction between sensing and sorting as they notify the object is sensed. As the material is moved from loading to sensing there is material interaction between it.Then it is passed through sensing to sorting they have material interaction.There is no direct material interaction between sensing to dispensing.Since the sensing unit is directly connected to loading and sorting unit there is spatial interaction between them.There is no spatial interaction between sensing and dispensing.
 
 
 
@@ -109,6 +110,10 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 
 
 ### Justification:
+                   There is energy interaction between sorting to loading,sensing and dispensing since every subsystem need power to work.There is no data interaction between sorting to loading and dispensing but sorting to sensing there is data interaction.Since materials are directly passed from sensing to sorting and sorting to dispensing and also there are 
+physically connected,they have material and spatial interactions.There is no material passed from sorting to loading there is no material interaction. Since sub system 3 and 1 are not physically connected there is no spatial interaction.
+                  
+   
 
 
 
@@ -122,5 +127,6 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 
 
 ### Justification:
+                  There is energy interaction between subsystem 4 to loading,sensing and sorting.There is data interaction between dispensing and loading because it notifies the completion of process and there is no data interaction between dispensing,sensing and sorting.There is no material interaction between dispensing to sensing and loading but as the material passes from sorting to dispensing there is material interaction between them.Since loading,sensing and dispensing are not physically connected there is no spatial interaction between them but dispensing and sorting are physically connected they have spatial interaction.
 
 
