@@ -29,7 +29,7 @@
 |  | Material used | 0 | Both in datum and in this we use same cardboard material  |
 | | Productive | -- | compared to datum it's working is complicated |
 |  | Maintenance | - | It cannot be well maintained | 
-| | Affordable | - | It is less expensive|
+| | Affordable | - | It is expensive|
 | 2. | Power supply | ++ | It consumes very less power as compared to datum |
 | | Material used | 0 | In both designs also same objects are used |
 | | Productive |++ | The datum is more complicated and it is not worth as compared to this |
@@ -75,10 +75,10 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | | Sub system 1 | | |
 -|-|-|-
 | | Sub system 2 | Sub system 3 |Sub system 4 |
-| Energy interaction | No | No | No |
-| Data interaction | Yes | No | Yes |
-| Material interaction | yes | No | yes |
-|Spatial interaction | yes | no | yes | 
+| Energy interaction | yes | Yes | yes |
+| Data interaction | No | no | no |
+| Material interaction | yes | yes | yes |
+|Spatial interaction | yes | no | no | 
 
 
 ### Justification:
@@ -88,10 +88,10 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | | Sub system 2 | | |
 -|-|-|-
 | | Sub system 1 | Sub system 3 | Sub system 4 |
-| Energy interaction | | | |
-| Data interaction | | | |
-| Material interaction | | | |
-| Spatial interaction | | | | 
+| Energy interaction |yes | yes |  yes |
+| Data interaction |no | yes| no |
+| Material interaction | yes | yes | yes |
+| Spatial interaction | yes | yes | no | 
 
 
 ### Justification
@@ -102,10 +102,10 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 | | Sub system 3 | | |
 -|-|-|-
 | | Sub system 1| Sub system 2 | Sub system 4 |
-| Energy interaction | | | |
-| Data interaction | | | |
-| Material interaction | | | |
-| Spatial interaction | | | |
+| Energy interaction | yes | yes | yes |
+| Data interaction | no | yes | no |
+| Material interaction | yes | yes | yes|
+| Spatial interaction | no | yes | yes |
 
 
 ### Justification:
@@ -114,11 +114,11 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 
 | | Sub system 4 | | |
 -|-|-|-
-| | Sub system 1 | Sub system 2 | Sub system 4 |
-| Energy interaction | | | |
-| Data interaction | | | |
-| Material interaction | | | |
-| Spatial interaction | | | |  
+| | Sub system 1 | Sub system 2 | Sub system 3 |
+| Energy interaction | yes | yes | yes |
+| Data interaction | yes | no | no |
+| Material interaction | yes | yes | yes|
+| Spatial interaction | no | no | yes |  
 
 
 ### Justification:
