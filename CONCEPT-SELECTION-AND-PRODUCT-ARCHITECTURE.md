@@ -29,7 +29,7 @@
 |  | Material used | 0 | Both in datum and in this we use same cardboard material  |
 | | Productive | -- | compared to datum it's working is complicated |
 |  | Maintenance | - | It cannot be well maintained | 
-| | Affordable | + | |
+| | Affordable | - | It is less expensive|
 | 2. | Power supply | ++ | It consumes very less power as compared to datum |
 | | Material used | 0 | In both designs also same objects are used |
 | | Productive |++ | The datum is more complicated and it is not worth as compared to this |
@@ -51,7 +51,12 @@
 The best concept selected is Design Idea 2 :- 
                                             It consumes less power for the completion of the process . The components used for this are not expensive and we use less components to build it.The maintenance is also easier compared to the other ideas . Also it is productive compared to others . It is also feasible.
 
+
+## Clustering of sub-function and functions into subsystems  in glass box/function tree:
+
+
 ![cluster](https://user-images.githubusercontent.com/46962832/53017428-f3f13500-3475-11e9-8014-f677f93313f4.png)
+
 
 IDENTIFIED LIST OF SUBSYSTEMS : 
 
@@ -62,8 +67,10 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 |3|Sorting|
 |4|Dispensing|
 
+## Functional tree Vs Component hierarchy:
 
-## System Interaction Detail Table:
+
+## System Interaction Details Table:
 
 | | Sub system 1 | | |
 -|-|-|-
