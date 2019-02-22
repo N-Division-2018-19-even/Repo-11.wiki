@@ -71,8 +71,8 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 
 ## Functional tree Vs Component hierarchy:
 
-![compo](https://user-images.githubusercontent.com/46950948/53086685-94edf780-352b-11e9-8a81-b32263d0470c.png)
-## System Interaction Details Table:
+(![functional tree](https://user-images.githubusercontent.com/46962832/52522302-6198a680-2ca9-11e9-9ecb-74f13864071d.png))|
+
 
 | | Sub system 1 | | |
 -|-|-|-
