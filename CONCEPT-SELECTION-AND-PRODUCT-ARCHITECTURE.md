@@ -51,6 +51,8 @@
 The best concept selected is Design Idea 2 :- 
                                             It consumes less power for the completion of the process . The components used for this are not expensive and we use less components to build it.The maintenance is also easier compared to the other ideas . Also it is productive compared to others . It is also feasible.
 
+![ds2](https://user-images.githubusercontent.com/46957281/52835749-d0448c80-310d-11e9-988d-1deb929b9da0.jpg)
+
 
 ## Clustering of sub-function and functions into subsystems  in glass box/function tree:
 
