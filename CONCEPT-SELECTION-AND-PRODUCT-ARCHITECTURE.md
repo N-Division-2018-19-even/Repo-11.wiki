@@ -62,12 +62,12 @@ The best concept selected is Design Idea 2 :-
 
 IDENTIFIED LIST OF SUBSYSTEMS : 
 
-|Sl. No.|SUB SYSTEM NAME|
--|-
-|1|Loading|
-|2|Sensing|
-|3|Sorting|
-|4|Dispensing|
+|Sl. No.|SUB SYSTEM NAME|  |
+-|-|-
+|1|Loading| Sai Prasanna |
+|2 | Sensing | Sharadhi.K.B |
+| 3 | Sorting | Samarth Vernekar |
+|4 | Dispensing | Monisha Keni |
 
 ## Functional tree Vs Component hierarchy:
 
