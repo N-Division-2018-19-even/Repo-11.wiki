@@ -31,10 +31,10 @@ SI.no|part name|material with which the part is made up of|Description about the
 1.|conveyer belt|crape tape|60 cm|1|-|
 2.|stand|aluminium square pipe|10 cm in length|4|cutting |
 3.|support to conveyor|acrylic sheet|30 cm in length|2|laser cutting|
-4.|screws|| | | | |
-5.|nuts||||||
-6.|washers||||||
-7.|nylon rod||||||
+4.|screws|-|m4,m3,| 20|- | 
+5.|nuts|-|m4,m3|20|-|
+6.|washers|-|m4,m3|20|-|
+7.|nylon rod|-|7 cm in length|2|-|
 8.|stand for dc motor|aluminium square pipe|15 cm in length|1|-|
 #### ****SORTING:
 
@@ -44,10 +44,21 @@ SI.no|part name|material with which the part is made up of|Description about the
 
 #### BOM:
 
+SI.no|part name|material with which the part is made up of|Description about the part|quantity required|fabrication process if needed|
+-|-|-|-|-|-|
+1.|servo motor|-|180 rpm|1|-|
+2.|foam sheet|-|30*30 mm|1|-|
+3.|screws|steel|m4,m3|18|-|
+4.|nuts|-|m4,m3|19|-|
+5.|washers|-|m4,m3|16|-|
+
 #### **DISPENSING:
 
 #### 3D Model:
 
 #### BOM:
-
+SI.no|part name|material with which the part is made up of|Description about the part|quantity required|fabrication process if needed|
+-|-|-|-|-|-|
+1.|foam sheet|-|30*30 mm|1|-|
+2.|insulation tape|-|-|1-|
 
