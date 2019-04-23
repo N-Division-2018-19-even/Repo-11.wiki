@@ -14,6 +14,8 @@ SI.no|part name|material with which the part is made up of|Description about the
 2.|screws|-|M4 20 mm|18|-|
 3.|nuts|-|M4 |18|-|
 4.|washers|-|m4|18|-|
+5.|stand|aluminium sqaure pipe |3|-|
+6.|insulation tape|-|1-|-|
 
 
 
