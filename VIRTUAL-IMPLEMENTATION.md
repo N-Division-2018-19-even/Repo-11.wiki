@@ -32,7 +32,10 @@ SI.no|part name|material with which the part is made up of|Description about the
 2.|stand|aluminium square pipe|10 cm in length|4|cutting |
 3.|support to conveyor|acrylic sheet|30 cm in length|2|laser cutting|
 4.|screws|| | | | |
-
+5.|nuts||||||
+6.|washers||||||
+7.|nylon rod||||||
+8.|stand for dc motor|aluminium square pipe|15 cm in length|1|-|
 #### ****SORTING:
 
 #### 3D Model:
