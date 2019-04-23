@@ -20,12 +20,11 @@ SI.no|part name|material with which the part is made up of|Description about the
 
 #### 3D Model:
 
-#### Flowchart:
+#### Flowchart:![flowchart](https://user-images.githubusercontent.com/46962832/56567763-3a2c5700-65d3-11e9-914e-2f58a7beaf1d.png)
 
 #### Circuit Diagram:
 
 #### BOM:
-
 
 
 #### ****SORTING:
