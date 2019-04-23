@@ -25,7 +25,11 @@ SI.no|part name|material with which the part is made up of|Description about the
 12.|washers|-|m4,m3|20|-|
 13.|nylon rod|-|7 cm in length|2|-|
 14.|stand for dc motor|aluminium square pipe|15 cm in length|1|-|
-
+15.|servo motor|-|180 rpm|1|-|
+16.|screws|steel|m4,m3|18|-|
+17.|nuts|-|m4,m3|19|-|
+18.|washers|-|m4,m3|16|-|
+19.|foam sheet|-|30*30 mm|1|-|
 
 
 
