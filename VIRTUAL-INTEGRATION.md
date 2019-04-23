@@ -17,3 +17,21 @@ SI.no|part name|material with which the part is made up of|Description about the
 4.|washers|-|m4|18|-|
 5.|stand|aluminium sqaure pipe |3|-|
 6.|insulation tape|-|1|-|
+7.|conveyer belt|crape tape|60 cm|1|-|
+8.|stand|aluminium square pipe|10 cm in length|4|cutting |
+9.|support to conveyor|acrylic sheet|30 cm in length|2|laser cutting|
+10.|screws|-|m4,m3,| 20|- | 
+11.|nuts|-|m4,m3|20|-|
+12.|washers|-|m4,m3|20|-|
+13.|nylon rod|-|7 cm in length|2|-|
+14.|stand for dc motor|aluminium square pipe|15 cm in length|1|-|
+
+
+
+
+
+
+
+
+
+
