@@ -8,7 +8,8 @@
 
 
 #### BOM:
-
+SI.no|part name|material with which the part is made up of|Description about the part|quantity required|fabrication process if needed|
+-|-|-|-|-|-|
 
 
 #### **SENSING:
