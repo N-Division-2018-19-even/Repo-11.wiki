@@ -60,7 +60,7 @@ SI.no|part name|material with which the part is made up of|Description about the
 #### **DISPENSING:
 
 #### 3D Model:
-
+![dispenser](https://user-images.githubusercontent.com/46962832/56752050-102a8e80-67a5-11e9-81fc-354b3c923c2e.jpg)
 #### BOM:
 SI.no|part name|material with which the part is made up of|Description about the part|quantity required|fabrication process if needed|
 -|-|-|-|-|-|
