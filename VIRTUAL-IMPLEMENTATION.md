@@ -19,7 +19,6 @@ SI.no|part name|material with which the part is made up of|Description about the
 5.|stand|aluminium sqaure pipe |3|-|
 6.|insulation tape|-|1|-|
 #### **SENSING:
-![circuit](https://user-images.githubusercontent.com/46962832/56727763-f4a49100-676e-11e9-8af8-591efb7cd08b.png))
 
 #### 3D Model:
 
@@ -29,6 +28,7 @@ SI.no|part name|material with which the part is made up of|Description about the
 
 #### Circuit Diagram:
 
+![circuit](https://user-images.githubusercontent.com/46962832/56727763-f4a49100-676e-11e9-8af8-591efb7cd08b.png))
 
 #### BOM:
 
