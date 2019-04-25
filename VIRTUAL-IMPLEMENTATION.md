@@ -48,7 +48,7 @@ SI.no|part name|material with which the part is made up of|Description about the
 ![sorting](https://user-images.githubusercontent.com/46962832/56751903-b924b980-67a4-11e9-9634-f862720462a1.jpg)
 
 #### Circuit Diagram:
-
+![circuit](https://user-images.githubusercontent.com/46962832/56753483-4289bb00-67a8-11e9-91c2-6a63b4ebff7d.png)
 #### BOM:
 
 SI.no|part name|material with which the part is made up of|Description about the part|quantity required|fabrication process if needed|
