@@ -7,7 +7,7 @@
 
 ## Circuit diagram of entire system:
 
-
+![circuit](https://user-images.githubusercontent.com/46962832/56753767-f12dfb80-67a8-11e9-8f80-709558e5c94d.png)
 ## Bill Of Material of entire system:
 
 SI.no|part name|material with which the part is made up of|Description about the part|quantity required|fabrication process if needed|
