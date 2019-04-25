@@ -43,6 +43,7 @@ SI.no|part name|material with which the part is made up of|Description about the
 #### ****SORTING:
 
 #### 3D Model:
+![sorting](https://user-images.githubusercontent.com/46962832/56751903-b924b980-67a4-11e9-9634-f862720462a1.jpg)
 
 #### Circuit Diagram:
 
