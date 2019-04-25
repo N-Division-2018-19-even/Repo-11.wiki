@@ -2,9 +2,11 @@
 * There are four subsystems in our design of shape sorting machine,namely
 * 1.Loading                     2.Sensor                              3.Sorting system                   4.Dispenser
 
-#### ****LOADING:
+### ****LOADING:
      
 #### 3D Model:
+
+![loading](https://user-images.githubusercontent.com/46962832/56751703-53d0c880-67a4-11e9-9dad-7d239e405f6b.jpg)
 
 
 #### BOM:
