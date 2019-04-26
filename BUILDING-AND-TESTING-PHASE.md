@@ -51,6 +51,15 @@ Program:
 ###  digitalWrite(d2,LOW);
 ### }
 
+## Built subsystem photo:
+
+
+## Sprint 2 testing phase:
+Functionally test report:
+                      * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and also the ir sensor.
+* The conveyor was moving in clockwise direction. * 
+
+## Sprint 3 Building Phase:
 
 
 
