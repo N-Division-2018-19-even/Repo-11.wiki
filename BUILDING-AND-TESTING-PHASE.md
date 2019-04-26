@@ -14,9 +14,43 @@
 ### Built subsystem  photo:
 
 ## Sprint 1 Testing Phase:
+
+
 ### Functionally test report:
                             As our requirement  of shape sorting machine we need drop object one by one from storage.So we built the sub system according to our plan.So it worked means object is droping one by one from storage.
                                                            
+
+## Sprint 2 building phase:
+
+Sub system name:
+                Sensing
+
+Fabrication plan:
+                 For our project of shape sorting machine we used acrylic sheet to give support to the conveyor belt. So we need laser cutting for that.We need sensor stand to give support to the sensor and to block the cube.We used nylon rod to make rotating of conveyor properly.And we connected dc motor through the support of stand to the conveyor to rotate it. 
+
+
+Interaction Aspect Details:
+
+Program:
+#### #include <Servo.h>
+### const int d1=2,d2=3,ir=3;
+### void setup() {
+###  pinMode(d1,OUTPUT);
+ ### pinMode(d2,OUTPUT);
+  ### pinMode(ir,INPUT);
+### Serial.begin(9600);
+### }
+### void loop() {
+ ###      movement();
+### Serial.println(ir_state);
+
+ ### }
+### void movement()
+### {
+###  digitalWrite(d1,HIGH);
+###  digitalWrite(d2,LOW);
+### }
+
 
 
 
