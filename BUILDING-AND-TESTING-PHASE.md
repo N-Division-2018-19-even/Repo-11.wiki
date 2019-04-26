@@ -1,4 +1,8 @@
-## Sub system name:
+
+## Sprint 1 building phase:
+
+
+### Sub system name:
                     Loading
 
 ### Fabrication plan:
@@ -7,8 +11,14 @@
 ### Interaction Aspect Details:
 
 
-Built subsystem  photo:
+### Built subsystem  photo:
 
-Sprint 1 Testing Phase:
-Functionally test report:
-                            As our requirement                                                               
+## Sprint 1 Testing Phase:
+### Functionally test report:
+                            As our requirement  of shape sorting machine we need drop object one by one from storage.So we built the sub system according to our plan.So it worked means object is droping one by one from storage.
+                                                           
+
+
+
+
+
