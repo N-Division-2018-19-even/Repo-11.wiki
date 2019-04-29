@@ -23,7 +23,7 @@
 ### Functionally test report:
 * As our requirement  of shape sorting machine we need drop object one by one from storage.
 * So we built the sub system according to our plan.
-* So it worked means object is droping one by one from storage.
+* So it worked means object is falling one by one from storage.
                                                            
 
 ## Sprint 2 building phase:
@@ -66,10 +66,38 @@ Program:
 
 ## Sprint 2 testing phase:
 Functionally test report:
- * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and also the ir sensor.
+ * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and also the ir sensor is worked and it is also sensing the object.
 * The conveyor was moving in clockwise direction. * 
 
 ## Sprint 3 Building Phase:
+
+Sub system name:
+                    Sorting
+
+Fabrication plan:
+* As we are using servo motor,rack and pinion to seperate the cube we attached servo motor to foam sheet with the help of screws and nuts.
+* Then we gave support to it through  base by attaching it through foam sheet.
+* We drilled servo motors fan to attach pinion to it.
+* And also we gave support to rack by using foam sheet.
+* We attached foam sheet to the base with the help of l-clamps,nuts and screws.
+
+
+Interaction Aspect Details:
+
+Program:
+
+
+Built subsystem photo:
+
+## Sprint 3 Testing Phase:
+
+Functionality Report:
+
+* As per our requirement when the sensor is sensing the cube the servo motor should on.
+* When the servo starts to rotate 180 degree the pinion which is attached to it should also rotate.
+* At that time,the rack should push the cube to the dispenser.So this worked.
+* Along this the dc motor should also on.
+
 
 
 
