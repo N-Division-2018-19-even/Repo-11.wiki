@@ -85,6 +85,38 @@ Fabrication plan:
 Interaction Aspect Details:
 
 Program:
+* #include <Servo.h>
+cconst int d1=2,d2=3,ir=3;
+* Servo myservo;  
+* int pos = 0;    
+* void setup() {
+* pinMode(d1,OUTPUT);
+* pinMode(d2,OUTPUT);
+* pinMode(ir,INPUT);
+* myservo.attach(9);
+* }
+
+* void loop() {
+* movement();
+* if(digitalRead(ir)==LOW)
+* {
+* for (pos = 0; pos <= 180; pos +=3)
+* { 
+* myservo.write(pos);              
+* delay(30);                       
+*    }
+* for (pos = 180; pos >= 0; pos -=30) 
+* { 
+* myservo.write(pos);              
+* delay(15);                       
+* }
+* }
+* }
+* void movement()
+* {
+* digitalWrite(d1,HIGH);
+* digitalWrite(d2,LOW);
+* } 
 
 
 Built subsystem photo:
