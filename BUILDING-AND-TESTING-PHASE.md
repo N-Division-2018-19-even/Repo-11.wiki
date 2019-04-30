@@ -123,15 +123,31 @@ Built subsystem photo:
 
 ## Sprint 3 Testing Phase:
 
-Functionality Report:
+Functionality test Report:
 
 * As per our requirement when the sensor is sensing the cube the servo motor should on.
 * When the servo starts to rotate 180 degree the pinion which is attached to it should also rotate.
 * At that time,the rack should push the cube to the dispenser.So this worked.
 * Along this the dc motor should also on.
 
+## Sprint 4 building phase:
+  
+Subsystem name:
+                Dispenser
+
+Fabrication plan:
+* We required two container to store the object so we made it by using foam sheet.
+* One container is for storing cube and another one is for storing sphere.
+
+Interaction aspect details:
+
+Built subsystem photo:
 
 
+Sprint 4 testing phase :
 
+Functionality test report:
+
+* Overall system is working properly as our requirement.
 
 
