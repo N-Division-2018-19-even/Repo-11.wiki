@@ -7,7 +7,7 @@
 
 ### Fabrication plan:
 * We used sheet metal to build this phase.
-* We went to workshop to bend the sheet metal to our required shape and to cut the unused part and to solder.
+* We went to workshop to bend the sheet metal to our required shape and we cut the unused part and soldered it accordingly.
 * We used aluminium square pipe to give support to the storage and we used  -------------     to cut the required part and required shape.
 * we attached storage to the base through nut and bolt.
 * And we connected storage  to stand by using nut and bolt.
@@ -21,9 +21,9 @@
 
 
 ### Functionally test report:
-* As our requirement  of shape sorting machine we need drop object one by one from storage.
+* As our requirement  of shape sorting machine we need drop object one by one from the storage.
 * So we built the sub system according to our plan.
-* So it worked means object is falling one by one from storage.
+* So it worked i.e. object is falling one by one from storage.
                                                            
 
 ## Sprint 2 building phase:
@@ -33,9 +33,9 @@ Sub system name:
 
 Fabrication plan:
 * For our project of shape sorting machine we used acrylic sheet to give support to the conveyor belt.
-* So we need laser cutting for that.
+* So we used  laser cutting technique to cut the acrylic sheet according to the planned design.
 * We need sensor stand to give support to the sensor and to block the cube.
-* We used nylon rod to make rotating of conveyor properly.
+* We used nylon rod for the rotation of conveyor belt.
 * And we connected dc motor through the support of stand to the conveyor to rotate it. 
 
 
