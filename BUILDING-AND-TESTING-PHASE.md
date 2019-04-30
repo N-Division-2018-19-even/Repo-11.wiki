@@ -66,7 +66,7 @@ Program:
 
 ## Sprint 2 testing phase:
 Functionally test report:
- * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and also the ir sensor is worked and it is also sensing the object.
+ * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and a the IR sensor worked and it is also senses the object.
 * The conveyor was moving in clockwise direction. * 
 
 ## Sprint 3 Building Phase:
@@ -75,7 +75,7 @@ Sub system name:
                     Sorting
 
 Fabrication plan:
-* As we are using servo motor,rack and pinion to seperate the cube we attached servo motor to foam sheet with the help of screws and nuts.
+* As we are using servo motor,rack and pinion to separate the cubes and the spheres we attached servo motor to foam sheet with the help of screws and nuts.
 * Then we gave support to it through  base by attaching it through foam sheet.
 * We drilled servo motors fan to attach pinion to it.
 * And also we gave support to rack by using foam sheet.
@@ -125,9 +125,9 @@ Built subsystem photo:
 
 Functionality test Report:
 
-* As per our requirement when the sensor is sensing the cube the servo motor should on.
-* When the servo starts to rotate 180 degree the pinion which is attached to it should also rotate.
-* At that time,the rack should push the cube to the dispenser.So this worked.
+* As per our requirement when the sensor is senses the cube ,the servo motor should on.
+* When the servo starts to rotate 180 degree the pinion which is attached to it should move to and fro accordingly .
+* At that time,the rack should push the cube to the dispenser.  So this worked.
 * Along this the dc motor should also on.
 
 ## Sprint 4 building phase:
