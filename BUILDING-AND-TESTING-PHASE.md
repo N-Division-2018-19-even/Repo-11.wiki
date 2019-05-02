@@ -154,6 +154,10 @@ cconst int d1=2,d2=3,ir=3;
 * One container is for storing cube and another one is for storing sphere.
 
 ### Interaction aspect details:
+* There is energy interaction between subsystem 4 to loading,sensing and sorting.
+* There is no data interaction between dispensing,sensing and sorting.
+* There is no material interaction between dispensing to sensing and loading but as the material passes from sorting to dispensing there is material interaction between them.
+* Since loading,sensing and dispensing are not physically connected there is no spatial interaction between them but dispensing and sorting are physically connected they have spatial interaction.
 
 ### Built subsystem photo:
 
