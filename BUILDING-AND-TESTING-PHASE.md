@@ -94,7 +94,10 @@
 
 
 ### Interaction Aspect Details:
-
+* There is no data interaction between sorting to loading and dispensing but sorting to sensing there is data interaction.
+* Since materials are directly passed from sensing to sorting and sorting to dispensing and also there are physically connected,they have material and spatial interactions.
+* There is no material passed from sorting to loading there is no material interaction.
+* Since sub system 3 and 1 are not physically connected there is no spatial interaction.
 ### Program:
 * #include <Servo.h>
 cconst int d1=2,d2=3,ir=3;
