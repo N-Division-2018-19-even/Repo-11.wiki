@@ -13,7 +13,11 @@
 * And we connected storage  to stand by using nut and bolt.
 
 ### Interaction Aspect Details:
-
+* There is electrical energy interaction between sub systems like sensing,sorting and dispensing.
+* No data interactions between loading to sensing,sorting and dispensing .
+* Since the object passes there is material interactions between loading and sensing .
+* Since loading and sensing are physically connected there is spatial interaction.
+* There is no material interaction and physical connection between loading to sorting and dispensing. 
 
 ### Built subsystem  photo:
 
@@ -28,10 +32,10 @@
 
 ## Sprint 2 building phase:
 
-Sub system name:
+### Sub system name:
                 Sensing
 
-Fabrication plan:
+### Fabrication plan:
 * For our project of shape sorting machine we used acrylic sheet to give support to the conveyor belt.
 * So we used  laser cutting technique to cut the acrylic sheet according to the planned design.
 * We need sensor stand to give support to the sensor and to block the cube.
@@ -39,9 +43,9 @@ Fabrication plan:
 * And we connected dc motor through the support of stand to the conveyor to rotate it. 
 
 
-Interaction Aspect Details:
+### Interaction Aspect Details:
 
-Program:
+### Program:
 * #include <Servo.h>
 * const int d1=2,d2=3,ir=3;
 * void setup() {
@@ -61,20 +65,21 @@ Program:
 * digitalWrite(d2,LOW);
 * }
 
-## Built subsystem photo:
+### Built subsystem photo:
 
 
 ## Sprint 2 testing phase:
-Functionally test report:
+
+### Functionally test report:
  * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and a the IR sensor worked and it is also senses the object.
 * The conveyor was moving in clockwise direction. * 
 
 ## Sprint 3 Building Phase:
 
-Sub system name:
+### Sub system name:
                     Sorting
 
-Fabrication plan:
+### Fabrication plan:
 * As we are using servo motor,rack and pinion to separate the cubes and the spheres we attached servo motor to foam sheet with the help of screws and nuts.
 * Then we gave support to it through  base by attaching it through foam sheet.
 * We drilled servo motors fan to attach pinion to it.
@@ -82,9 +87,9 @@ Fabrication plan:
 * We attached foam sheet to the base with the help of l-clamps,nuts and screws.
 
 
-Interaction Aspect Details:
+### Interaction Aspect Details:
 
-Program:
+### Program:
 * #include <Servo.h>
 cconst int d1=2,d2=3,ir=3;
 * Servo myservo;  
@@ -119,11 +124,11 @@ cconst int d1=2,d2=3,ir=3;
 * } 
 
 
-Built subsystem photo:
+### Built subsystem photo:
 
 ## Sprint 3 Testing Phase:
 
-Functionality test Report:
+### Functionality test Report:
 
 * As per our requirement when the sensor is senses the cube ,the servo motor should on.
 * When the servo starts to rotate 180 degree the pinion which is attached to it should move to and fro accordingly .
@@ -132,21 +137,21 @@ Functionality test Report:
 
 ## Sprint 4 building phase:
   
-Subsystem name:
+### Subsystem name:
                 Dispenser
 
-Fabrication plan:
+### Fabrication plan:
 * We required two container to store the object so we made it by using foam sheet.
 * One container is for storing cube and another one is for storing sphere.
 
-Interaction aspect details:
+### Interaction aspect details:
 
-Built subsystem photo:
+### Built subsystem photo:
 
 
-Sprint 4 testing phase :
+## Sprint 4 testing phase :
 
-Functionality test report:
+### Functionality test report:
 
 * Overall system is working properly as our requirement.
 
