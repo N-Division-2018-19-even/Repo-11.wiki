@@ -49,7 +49,7 @@
 * As the material is moved from loading to sensing there is material interaction between it.
 * Then it is passed through sensing to sorting they have material interaction.There is no direct material interaction between sensing to dispensing.
 * Since the sensing unit is directly connected to loading and sorting unit there is spatial interaction between them. 
-* There is no spatial interaction between sensing and dispensing.**
+* There is no spatial interaction between sensing and dispensing.
 
 ### Program:
 * #include <Servo.h>
@@ -78,7 +78,7 @@
 
 ### Functionally test report:
  * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and a the IR sensor worked and it is also senses the object.
-* The conveyor was moving in clockwise direction. * 
+* The conveyor was moving in clockwise direction. 
 
 ## Sprint 3 Building Phase:
 
