@@ -44,6 +44,12 @@
 
 
 ### Interaction Aspect Details:
+* There is energy interaction between sensing to sorting,dispensing.
+* There is no data interaction between sensing to sorting and dispensing.There is data interaction between sensing and sorting as they notify the object is sensed.
+* As the material is moved from loading to sensing there is material interaction between it.
+* Then it is passed through sensing to sorting they have material interaction.There is no direct material interaction between sensing to dispensing.
+* Since the sensing unit is directly connected to loading and sorting unit there is spatial interaction between them. 
+* There is no spatial interaction between sensing and dispensing.**
 
 ### Program:
 * #include <Servo.h>
