@@ -139,7 +139,7 @@ cconst int d1=2,d2=3,ir=3;
 
 ### Functionality test Report:
 
-* As per our requirement when the sensor is senses the cube ,the servo motor should on.
+* As per our requirement when the sensor senses the cube ,the servo motor should on.
 * When the servo starts to rotate 180 degree the pinion which is attached to it should move to and fro accordingly .
 * At that time,the rack should push the cube to the dispenser.  So this worked.
 * Along this the dc motor should also on.
