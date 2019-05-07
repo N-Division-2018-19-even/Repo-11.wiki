@@ -2,9 +2,13 @@
 ## Sprint 1 building phase:
 
 
-### Sub system name:
-                    Loading 
-     **PHOTO** : 
+### Sub system name:                                                                                                                                                                                                                       
+                                                                                                                                                                                                                               
+                
+ ##  Loading                                                                                                  
+                                                                                                            
+   
+###  Photo : 
 ![IMG_20190507_223731](https://user-images.githubusercontent.com/46950948/57320083-b7031900-711b-11e9-8b3d-c2f7291af70c.jpg)
 
 
