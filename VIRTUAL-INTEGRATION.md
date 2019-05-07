@@ -1,6 +1,5 @@
 ## Assembly of entire system:
 
-## 3D Model of entire system
 
 ## Flowchart of entire system:
 
