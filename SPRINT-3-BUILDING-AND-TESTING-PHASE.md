@@ -1,7 +1,12 @@
 ## Sprint 3 Building Phase:
 
 ### Sub system name:
-                    Sorting
+
+ **Sorting**
+### Photo
+![IMG_20190507_234356](https://user-images.githubusercontent.com/46950948/57322884-3eec2180-7122-11e9-952f-029260908b97.jpg)
+
+
 
 ### Fabrication plan:
 * As we are using servo motor,rack and pinion to separate the cubes and the spheres we attached servo motor to foam sheet with the help of screws and nuts.
