@@ -4,6 +4,10 @@
 ### Sub system name:
                 Sensing
 
+Photo :
+
+
+
 ### Fabrication plan:
 * For our project of shape sorting machine we used acrylic sheet to give support to the conveyor belt.
 * So we used  laser cutting technique to cut the acrylic sheet according to the planned design.
