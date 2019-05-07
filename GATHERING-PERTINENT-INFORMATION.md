@@ -23,7 +23,7 @@
 
 
   ## 2. Arduino MegA:
-*Arduino is an open-source hardware and software company, project and user community that designs and  manufactures single-board micro controllers and micro-controller kits for building digital devices and interactive objects   that can sense and control both physically and digitally.
+* Arduino is an open-source hardware and software company, project and user community that designs and  manufactures single-board micro controllers and micro-controller kits for building digital devices and interactive objects   that can sense and control both physically and digitally.
 * Its products are licensed under the GNU Lesser General Public   
 ###  License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software  
 ###  distribution by anyone.
@@ -88,8 +88,10 @@
 
 
       ## 6.  Resistance Box 
-
-            ###  The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
+* The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. 
+* The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
+* The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. 
+* The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
 ###  The resistance box is of three types. They are
 ###     High resistance Box
 ###     Low Resistance box
@@ -102,20 +104,26 @@
 
 
      ## 7.  Dc Motor
- 
-           ###   A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
-###  DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
+ * A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.
+*  The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
+* DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. 
+* A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. 
+* Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. 
+* Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
 
 ![dc motor](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
       ## 8.   Breadboard
-
-          ###  A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows
+* A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
+* The Functions of a Breadboard. A breadboard is a platform you can use to build and test electronic circuits, usually without having to do any soldering. Certain parts of the breadboard are wired together so that electricity can flow from component to component in orderly rows.
 
 ![breadboard](https://cdn-shop.adafruit.com/970x728/64-00.jpg)
 
    ##  9.  Conveyor belt
-               ### A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley. There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more.  
+* A conveyor belt is the carrying medium of a belt conveyor system (often shortened to belt conveyor). A belt conveyor system is one of many types of conveyor systems. 
+* A belt conveyor system consists of two or more pulleys (sometimes referred to as drums), with an endless loop of carrying medium—the conveyor belt—that rotates about them. 
+* One or both of the pulleys are powered, moving the belt and the material on the belt forward. The powered pulley is called the drive pulley while the unpowered pulley is called the idler pulley.
+*  There are two main industrial classes of belt conveyors; Those in general material handling such as those moving boxes along inside a factory and bulk material handling such as those used to transport large volumes of resources and agricultural materials, such as grain, salt, coal, ore, sand, overburden and more.  
   
 ![conveyor belt](https://img.brickowl.com/files/image_cache/larger/lego-conveyor-belt-part-4-2-353304.jpg)
 
@@ -130,7 +138,8 @@
 
 ### Ans  There are many solutions are available for shape and color sorting machines.We always pursuit product quality and customers satisfaction .
 ###      One working prototype based on automatic color sorter machine:
-###                   TCS230 sensor was used to detect the color of the product and the PIC165F628A micro controller was used to control the overall process.The identification of the color based on the frequency analysis of the output of TCS230 sensor.Two conveyor belts were used,each controlled by separate DC motors.The first belt is for placing the product to be analyzed by the color sensor and the second belt is for moving the container,having separated compartments in order to separate products.The experimental results promise that the prototype will fulfill the needs for higher production and precise quality in the field of automation. 
+###                   TCS230 sensor was used to detect the color of the product and the PIC165F628A micro controller was used to control the overall process.The identification of the color based on the frequency analysis of the output of TCS230 sensor.Two conveyor belts were used,each controlled by separate DC motors.
+* The first belt is for placing the product to be analyzed by the color sensor and the second belt is for moving the container,having separated compartments in order to separate products.The experimental results promise that the prototype will fulfill the needs for higher production and precise quality in the field of automation. 
 
 1) https://howtomechatronics.com/projects/arduino-color-sorter-project/
 
