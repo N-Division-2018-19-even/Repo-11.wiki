@@ -52,7 +52,7 @@ Material used| 1 | 1 | 0 |  1  |  3
 2. Machine should be Productive.
 3. Machine should be well maintained.
 4. machine should work through power supply. 
-5. The material used for sorting is cardboard.
+5. The material used for sorting is foam sheet.
 
 ### Problem Definition Version 1.1 ### 
 
@@ -63,11 +63,11 @@ Material used| 1 | 1 | 0 |  1  |  3
 1. Cost of the machine should not exceed Rs 4000/-.
 2. The object should be sorted is sphere and cube.
 3. The machine should store 10 objects.
-4. The dimension of the objects to be sorted is; for sphere,diameter = 5 cm and for cube,side=5 cm.
+4. The dimension of the objects to be sorted is; for sphere,diameter approximately = 3 cm and for cube,side=5 cm.
   
 ### Problem Definition Version 1.2 ###
 
-" In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a interactive shape sorting machine which should be affordable,productive,well-maintained,machine should work through power supply and the material used is cardboard.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of diameter 5 cm and cube of side 5 cm and the machine should store 10 objects". 
+" In a cargo warehouse there is need of sorting different packages based on shape and color.The warehouse manager is wishing to automate this process.Design a interactive shape sorting machine which should be affordable,productive,well-maintained,machine should work through power supply and the material used is foam sheet.Cost of the machine should not exceed Rs 4000/-,object to be sorted is sphere of diameter approximately 5 cm and cube of side 5 cm and the machine should store 10 objects". 
 
 ### List of functions : 
 
@@ -75,12 +75,11 @@ Material used| 1 | 1 | 0 |  1  |  3
 2. The machine should sense the shape of the object.
 3. The storage is required before sorting.
 4. The separated products are collected through compartments. 
-5. The machine should give notification when the process is completed.
 
 
 ### Problem Definition Version 1.3 ###
 
-**" In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through power supply and the material used is cardboard .The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting , the products separated are collected through compartments and the machine should give notification when the sorting process is completed ".**
+**" In a cargo warehouse there is need of sorting different packages based on shape and color. The warehouse manager is wishing to automate this process.Design a innovative,interactive shape sorting machine which should be affordable,productive,well-maintained,the machine should work through power supply.The cost of the machine should not exceed Rs 4000/-,object should be sorted is sphere of diameter approximately 5 cm and cube of side 5 cm,should store 10 objects. The machine should sort 1 object at a time , it should sense the shape of the object ,the storage is required before sorting , the products separated are collected through compartments".**
 
 
 
