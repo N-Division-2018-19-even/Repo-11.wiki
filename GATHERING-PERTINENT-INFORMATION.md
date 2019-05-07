@@ -25,8 +25,7 @@
   ## 2. Arduino MegA:
 * Arduino is an open-source hardware and software company, project and user community that designs and  manufactures single-board micro controllers and micro-controller kits for building digital devices and interactive objects   that can sense and control both physically and digitally.
 * Its products are licensed under the GNU Lesser General Public   
-###  License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software  
-###  distribution by anyone.
+ License (LGPL) or the GNU General Public License (GPL),[1] permitting the manufacture of Arduino boards and software  distribution by anyone.
 * Arduino boards are available commercially in preassembled form or as do-it-yourself (DIY) kits.  
 * Arduino board designs use a variety of microprocessors and controllers. 
 * The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. 
@@ -45,7 +44,7 @@
 * 2 Compound Automatic
 * Types
 * Manual
-   #### A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire.
+* A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire.
 *  This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation.
 *  since the insulation is not bonded to the wire, it then pulls easily off the end. This type of wire stripper can be used on wires of any size. 
 * Another type of manual wire stripper is very similar to the simple design previously mentioned, except this type has several notches of varying size. 
@@ -54,9 +53,8 @@
   
 ![wire stripper](https://www.wildetool.com/wp-content/uploads/2017/02/085432020987-e1492722258395.png)
 
-      ## 4.  Stepper Motor  
-     
-          ###  A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. 
+## 4.  Stepper Motor  
+* A stepper motor or step motor or stepping motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. 
 * The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 * Stepper motor performance is strongly dependent on the driver circuit.
 *  Torque curves may be extended to greater speeds if the stator poles can be reversed more quickly, the limiting factor being a combination of the winding inductance.
@@ -70,8 +68,7 @@
 
 
   ##  5.  Stepper Motor Driver
-    
-            ###  AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. 
+* AC Input stepper motor drivers offer superior torque characteristics over a wide speed range, from low to high speeds, providing a large speed ratio. 
 * Supports Closed Loop control without gain tuning or hunting problems when used with the AlphaStep AZ Series (absolute mechanical encoder) motor or the AlphaStep AR Series (built-in resolver) motor for superior control. 
 * The RKII Series (open loop) is ideal for demanding applications where feedback is not required.
 
@@ -92,12 +89,12 @@
 * The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
 * The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. 
 * The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained.
-###  The resistance box is of three types. They are
-###     High resistance Box
-###     Low Resistance box
-###     Fractional Resistance Box
-###     The value of the high resistance box lies from 1Ω to 5000Ω or above while the value of the low resistance box is between 1 to 500Ω. In fractional resistance box, the value of resistance is in the form of a fraction. The range of fractional box lies between 0.1Ω to 50Ω.
-###     The construction of the box is simple and cheap. The resistance box is available in different designs. It is also used for testing and designing the circuit in the laboratory.
+* The resistance box is of three types. They are
+* High resistance Box
+* Low Resistance box
+* Fractional Resistance Box
+* The value of the high resistance box lies from 1Ω to 5000Ω or above while the value of the low resistance box is between 1 to 500Ω. In fractional resistance box, the value of resistance is in the form of a fraction. The range of fractional box lies between 0.1Ω to 50Ω.
+* The construction of the box is simple and cheap. The resistance box is available in different designs. It is also used for testing and designing the circuit in the laboratory.
 
 
 ![resistor box](https://cdn.sparkfun.com//assets/parts/6/1/7/1/10969-04.jpg)
@@ -136,9 +133,9 @@
 	2019 dictonary.com, http://www.dictionary.com/browse/bibliography
  ## 6.   What direct solutions are available for the need statement given for you?List all the solutions with images and brief description with proper citation.
 
-### Ans  There are many solutions are available for shape and color sorting machines.We always pursuit product quality and customers satisfaction .
-###      One working prototype based on automatic color sorter machine:
-###                   TCS230 sensor was used to detect the color of the product and the PIC165F628A micro controller was used to control the overall process.The identification of the color based on the frequency analysis of the output of TCS230 sensor.Two conveyor belts were used,each controlled by separate DC motors.
+* Ans  There are many solutions are available for shape and color sorting machines.We always pursuit product quality and customers satisfaction .
+* One working prototype based on automatic color sorter machine:
+* TCS230 sensor was used to detect the color of the product and the PIC165F628A micro controller was used to control the overall process.The identification of the color based on the frequency analysis of the output of TCS230 sensor.Two conveyor belts were used,each controlled by separate DC motors.
 * The first belt is for placing the product to be analyzed by the color sensor and the second belt is for moving the container,having separated compartments in order to separate products.The experimental results promise that the prototype will fulfill the needs for higher production and precise quality in the field of automation. 
 
 1) https://howtomechatronics.com/projects/arduino-color-sorter-project/
