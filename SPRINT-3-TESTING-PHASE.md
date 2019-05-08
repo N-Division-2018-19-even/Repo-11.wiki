@@ -4,7 +4,7 @@
 ## INPUTS:
 * External power supply is given to the dc motor to run the conveyor.
 
-TASKS:
+## TASKS:
 * Continuing the code of sensor and dc motor we have to write the code for servo according to our requirement.We have to make the connections of servo motor to arduino. We have to write the code for it in arduino ide.
 
 ## OUTPUT:
