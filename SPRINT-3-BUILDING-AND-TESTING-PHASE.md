@@ -3,24 +3,14 @@
 ### Sub system name:
 
  **Sorting**
-### Photo
-![IMG_20190507_234356](https://user-images.githubusercontent.com/46950948/57322884-3eec2180-7122-11e9-952f-029260908b97.jpg)
-
-
 
 ### Fabrication plan:
-* As we are using servo motor,rack and pinion to separate the cubes and the spheres we attached servo motor to foam sheet with the help of screws and nuts.
-* Then we gave support to it through  base by attaching it through foam sheet.
-* We drilled servo motors fan to attach pinion to it.
-* And also we gave support to rack by using foam sheet.
-* We attached foam sheet to the base with the help of l-clamps,nuts and screws.
+* As we are using servo motor,rack and pinion to separate the cubes and the spheres we attached servo motor to foam sheet with the help of screws and nuts.Then we gave support to it through  base by attaching it through foam sheet. We drilled servo motors fan to attach pinion to it.And also we gave support to rack by using foam sheet. We attached foam sheet to the base with the help of l-clamps,nuts and screws.
 
 
 ### Interaction Aspect Details:
-* There is no data interaction between sorting to loading and dispensing but sorting to sensing there is data interaction.
-* Since materials are directly passed from sensing to sorting and sorting to dispensing and also there are physically connected,they have material and spatial interactions.
-* There is no material passed from sorting to loading there is no material interaction.
-* Since sub system 3 and 1 are not physically connected there is no spatial interaction.
+* There is no data interaction between sorting to loading and dispensing but sorting to sensing there is data interaction.Since materials are directly passed from sensing to sorting and sorting to dispensing and also there are physically connected,they have material and spatial interactions.There is no material passed from sorting to loading there is no material interaction.Since sub system 3 and 1 are not physically connected there is no spatial interaction.
+
 ### Program:
 * #include <Servo.h>
 cconst int d1=2,d2=3,ir=3;
@@ -58,11 +48,11 @@ cconst int d1=2,d2=3,ir=3;
 
 ### Built subsystem photo:
 
+![IMG_20190507_234356](https://user-images.githubusercontent.com/46950948/57322884-3eec2180-7122-11e9-952f-029260908b97.jpg)
+
+
 ## Sprint 3 Testing Phase:
 
 ### Functionality test Report:
 
-* As per our requirement when the sensor senses the cube ,the servo motor should on.
-* When the servo starts to rotate 180 degree the pinion which is attached to it should move to and fro accordingly .
-* At that time,the rack should push the cube to the dispenser.  So this worked.
-* Along this the dc motor should also on.
+* As per our requirement when the sensor senses the cube ,the servo motor should on. When the servo starts to rotate 180 degree the pinion which is attached to it should move to and fro accordingly . At that time,the rack should push the cube to the dispenser.  So this worked. Along this the dc motor should also on.
