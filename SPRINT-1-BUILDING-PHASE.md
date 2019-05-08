@@ -28,10 +28,3 @@
 ### Built subsystem  photo:
 ![IMG_20190507_223731](https://user-images.githubusercontent.com/46950948/57320083-b7031900-711b-11e9-8b3d-c2f7291af70c.jpg)
 
-## Sprint 1 Testing Phase:
-
-
-### Functionally test report:
-* As our requirement  of shape sorting machine we need drop object one by one from the storage.So we built the sub system according to our plan.So it worked i.e. object is falling one by one from storage.
-                                                           
-
