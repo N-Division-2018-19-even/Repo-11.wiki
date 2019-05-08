@@ -3,10 +3,6 @@
 ### Subsystem name:
 
   **Dispenser**
-### Photo 
-
-![IMG_20190507_223912](https://user-images.githubusercontent.com/46950948/57323033-97232380-7122-11e9-8b76-96b79a0c892d.jpg)
-
 
 
 ### Fabrication plan:
@@ -22,3 +18,5 @@
 ### Built subsystem photo:
 
 
+![
+IMG_20190507_223912](https://user-images.githubusercontent.com/46950948/57323033-97232380-7122-11e9-8b76-96b79a0c892d.jpg)
