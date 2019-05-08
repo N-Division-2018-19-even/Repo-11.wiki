@@ -5,10 +5,6 @@
 
  **SENSING**
 
-### Photo :
-
-![IMG_20190507_231844](https://user-images.githubusercontent.com/46950948/57321575-4231de00-711f-11e9-8496-38040c38f7e5.jpg)
-
 
 
 
@@ -40,6 +36,8 @@
 * }
 
 ### Built subsystem photo:
+
+![IMG_20190507_231844](https://user-images.githubusercontent.com/46950948/57321575-4231de00-711f-11e9-8496-38040c38f7e5.jpg)
 
 
 ## Sprint 2 testing phase:
