@@ -8,18 +8,6 @@
  ##  Loading                                                                                                  
                                                                                                          
 ### Fabrication plan:
-
-|Part|off-the shelf part custom made or hand crafted part|type of material|fabrication process needed|approximate time needed for fabrication|
--|-|-|-|-|
-
-
-
-
-
-
-
-
-
 * We used sheet metal to build this phase.We went to workshop to bend the sheet metal to our required shape and we cut the unused part and soldered it accordingly.We used aluminium square pipe to give support to the storage and we used cutter to cut the required part and required shape.We attached storage unit to the base through nut and bolt.And we connected storage  to stand by using nut and bolt.
 
 ### Interaction Aspect Details:
