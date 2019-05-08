@@ -17,7 +17,7 @@
 * So we used  laser cutting technique to cut the acrylic sheet according to the planned design.
 * We need sensor stand to give support to the sensor and to block the cube.
 * We used nylon rod for the rotation of conveyor belt.
-* And we connected dc motor through the support of stand to the conveyor to rotate it. 
+* And we connected dc motor through the support of stand to theconveyor to rotate it. 
 
 
 ### Interaction Aspect Details:
@@ -54,5 +54,5 @@
 ## Sprint 2 testing phase:
 
 ### Functionally test report:
- * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and a the IR sensor worked and it is also senses the object.
+ * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and a the IR sensor worked and it's also senses the object.
 * The conveyor was moving in clockwise direction. 
