@@ -22,8 +22,3 @@
 ### Built subsystem photo:
 
 
-## Sprint 4 testing phase :
-
-### Functionality test report:
-
-* Overall system is working properly as our requirement.
