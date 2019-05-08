@@ -40,7 +40,3 @@
 ![IMG_20190507_231844](https://user-images.githubusercontent.com/46950948/57321575-4231de00-711f-11e9-8496-38040c38f7e5.jpg)
 
 
-## Sprint 2 testing phase:
-
-### Functionally test report:
- * When we run the program of this phase by connecting the wires to arduino ,then by uploading, the dc motor worked and a the IR sensor worked and it's also senses the object.The conveyor was moving in clockwise direction. 
